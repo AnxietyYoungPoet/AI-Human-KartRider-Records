@@ -1,4 +1,4 @@
-# AI-human-Kartrider-Records
+# AI-Human-KartRider-Records
 
 跑跑卡丁车 AI 与人类无改成绩索引。
 
@@ -8,7 +8,7 @@
 
 只收录来源能确认车辆无改的成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。
 
-公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-human-Kartrider-Records/pulls) 或 [Issue](https://github.com/AnxietyYoungPoet/AI-human-Kartrider-Records/issues/new/choose) 补充记录或纠错。
+公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls) 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。
 
 发布时间是 B 站投稿时间（北京时间 UTC+08:00）。成绩保留来源精度，车手和 UP 主分别标注。「—」表示来源未明确。原视频、分 P 和时间跳转均指向 B 站。
 
