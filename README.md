@@ -20,7 +20,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 人类 | **1:30.99** | 电音 V1 · 原版 · S2 · 组队 · 韩服 | [李宰赫](https://space.bilibili.com/3546582230240150) | [ZerolCloud](https://space.bilibili.com/127614) | 2021-07-19 16:52:46 | [原视频](https://www.bilibili.com/video/BV1Q64y1s7xP/) · [补充](https://www.bilibili.com/video/BV1rw41197yc/) | 标题 |
+| 人类 | **1:30.99** | 电音 V1 · 原版、带飞宠 · S2 · 组队 · 韩服 | [李宰赫](https://space.bilibili.com/3546582230240150) | [ZerolCloud](https://space.bilibili.com/127614) | 2021-07-19 16:52:46 | [原视频](https://www.bilibili.com/video/BV1Q64y1s7xP/) · [1:48](https://www.bilibili.com/video/BV1Q64y1s7xP/?t=108) · [补充](https://www.bilibili.com/video/BV1rw41197yc/) | 车手原片标题与转载结算。 [李宰赫原片](https://www.youtube.com/watch?v=mDNhmvVmNM0)标题标注「순정」（原版）。转载结算后的车辆预览可见飞宠。 |
 | AI | **1:31.968** | 白骑士 · 无改 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-05 18:48:00 | [原视频](https://www.bilibili.com/video/BV1XykYzzE4v/) · [1:40](https://www.bilibili.com/video/BV1XykYzzE4v/?t=100) | 标题与简介。 结算显示 1:31.96。简介注明首圈 46.688 秒、第二圈 45.280 秒。 |
 | AI | **1:31.984** | 白骑士 · 无改 · 单车两圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-04 15:45:54 | [原视频](https://www.bilibili.com/video/BV1cSkpz4E7X/) | 标题 |
 | AI | **1:32.224** | 极影（投稿用名） · 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-02 23:31:02 | [原视频](https://www.bilibili.com/video/BV1ERkezQEGX/) · [1:41](https://www.bilibili.com/video/BV1ERkezQEGX/?t=101) · [补充](https://www.bilibili.com/video/BV1es1RzCEkK/) | 结算旁成绩卡。 发布时间对应纯享版；另有同作者早先投稿。 |

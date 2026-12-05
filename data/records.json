@@ -237,7 +237,7 @@
     "time_ms": 90990,
     "precision_ms": 10,
     "kart": "电音 V1",
-    "setup": "原版",
+    "setup": "原版、带飞宠",
     "speed": "S2",
     "mode": "组队",
     "runtime": "韩服",
@@ -247,10 +247,10 @@
     "uploader_bilibili": "https://space.bilibili.com/127614",
     "published_at": "2021-07-19T16:52:46+08:00",
     "video": "https://www.bilibili.com/video/BV1Q64y1s7xP/",
-    "evidence": "标题",
-    "video_at_seconds": null,
+    "evidence": "车手原片标题与转载结算",
+    "video_at_seconds": 108,
     "other_video": "https://www.bilibili.com/video/BV1rw41197yc/",
-    "note": null
+    "note": "[李宰赫原片](https://www.youtube.com/watch?v=mDNhmvVmNM0)标题标注「순정」（原版）。转载结算后的车辆预览可见飞宠。"
   },
   {
     "game": "跑跑卡丁车端游规则",
