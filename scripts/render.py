@@ -33,6 +33,7 @@ def validate(records):
     if not records:
         raise ValueError("Empty catalogue")
     seen = set()
+    human_tracks = set()
     author_by_url = {}
     for record in records:
         if set(record) != set(FIELDS):
@@ -47,6 +48,16 @@ def validate(records):
             raise ValueError(f"Bad source precision in {record}")
         if record["kind"] not in ("AI", "人类") or record["game"] not in GAMES:
             raise ValueError(f"Unknown category in {record}")
+        setup = (record["setup"] or "").split("、")
+        if setup[0] not in ("无改", "原版") or any(
+            "改" in item and item != "无改" for item in setup
+        ):
+            raise ValueError(f"Vehicle must be documented as unmodified in {record}")
+        if record["kind"] == "人类":
+            group = (record["game"], record["track"])
+            if group in human_tracks:
+                raise ValueError(f"Only the fastest human result belongs in {group}")
+            human_tracks.add(group)
         stamp = datetime.fromisoformat(record["published_at"])
         if stamp.utcoffset() != timedelta(hours=8) or len(record["published_at"]) != 25:
             raise ValueError(f"Expected complete UTC+08:00 timestamp in {record}")
@@ -121,7 +132,9 @@ def readme(records):
     ai_uploaders = len({record["uploader_bilibili"] for record in records if record["kind"] == "AI"})
     tracks = len({record["track"] for record in records})
     text = [
-        "# 跑跑卡丁车人类与 AI 成绩索引",
+        "# AI-human-Kartrider-Records",
+        "",
+        "跑跑卡丁车 AI 与人类无改成绩索引。",
         "",
         f"从哔哩哔哩收录的 {len(records)} 条公开完赛成绩，覆盖 {tracks} 个赛道或正反向项目。"
         f"其中 {counts['AI']} 条 AI 成绩来自 {ai_uploaders} 位 UP 主，另有 {counts['人类']} 条人类成绩。",
@@ -129,8 +142,11 @@ def readme(records):
         "[CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · "
         "[纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)",
         "",
-        "按游戏和赛道查找。赛道内先列 AI，再列人类，同类按成绩排序。"
-        "不同车辆、改装、飞宠、速度档、模式和模拟环境会影响用时。相邻行只便于找视频。",
+        "只收录来源能确认车辆无改的成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。"
+        "AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。",
+        "",
+        "公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-human-Kartrider-Records/pulls)"
+        " 或 [Issue](https://github.com/AnxietyYoungPoet/AI-human-Kartrider-Records/issues/new/choose) 补充记录或纠错。",
         "",
         "发布时间是 B 站投稿时间（北京时间 UTC+08:00）。成绩保留来源精度，车手和 UP 主分别标注。"
         "「—」表示来源未明确。原视频、分 P 和时间跳转均指向 B 站。",
@@ -144,8 +160,9 @@ def readme(records):
     for track in dict.fromkeys(record["track"] for record in pc):
         text.extend((f"### {track}", "", table([record for record in pc if record["track"] == track]), ""))
     for game in GAMES[1:]:
-        text.extend((f"## {game}", "", table([record for record in records if record["game"] == game], show_track=True), ""))
-    text.extend(("## 补充记录", "", "欢迎用 Issue 或 PR 提交出处。索引引用原帖并保留投稿署名。", ""))
+        matching = [record for record in records if record["game"] == game]
+        if matching:
+            text.extend((f"## {game}", "", table(matching, show_track=True), ""))
     return "\n".join(text)
 
 
