@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 26 条公开完赛成绩，覆盖 12 个赛道或正反向项目。其中 14 条 AI 成绩来自 8 位 UP 主，另有 12 条人类成绩。
+从哔哩哔哩收录的 27 条公开完赛成绩，覆盖 12 个赛道或正反向项目。其中 15 条 AI 成绩来自 8 位 UP 主，另有 12 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -20,6 +20,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:31.888** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-05 23:56:00 | [原视频](https://www.bilibili.com/video/BV11UCcz6EBh/) · [1:40](https://www.bilibili.com/video/BV11UCcz6EBh/?t=100) | 标题与简介。 结算显示 1:31.88。简介注明手动 EX、首圈 46.656 秒、第二圈 45.232 秒，同屏幽灵车为上期回放。 |
 | AI | **1:31.968** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-05 18:48:00 | [原视频](https://www.bilibili.com/video/BV1XykYzzE4v/) · [1:40](https://www.bilibili.com/video/BV1XykYzzE4v/?t=100) | 标题与简介。 结算显示 1:31.96。简介注明首圈 46.688 秒、第二圈 45.280 秒。视频画面未见飞宠。 |
 | AI | **1:31.984** | 白骑士 · 无改、无飞宠 · 单车两圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-04 15:45:54 | [原视频](https://www.bilibili.com/video/BV1cSkpz4E7X/) | 标题。 视频画面未见飞宠。 |
 | AI | **1:32.224** | 极影（投稿用名） · 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-02 23:31:02 | [原视频](https://www.bilibili.com/video/BV1ERkezQEGX/) · [1:41](https://www.bilibili.com/video/BV1ERkezQEGX/?t=101) · [补充](https://www.bilibili.com/video/BV1es1RzCEkK/) | 结算旁成绩卡。 发布时间对应纯享版；另有同作者早先投稿。 |
