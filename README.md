@@ -6,7 +6,7 @@
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
-只收录来源能确认车辆无改的常规驾驶成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。
+只收录来源能确认车辆无改的常规驾驶成绩。各赛道按用时从短到长排列。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。
 
 公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls) 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。
 
@@ -44,9 +44,9 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| 人类 | **1:47.92** | 黑色棉花糖 V1 · 原版 · S2 · 个人 | [卡尔](https://space.bilibili.com/8849682) | [皮卡皮卡尔](https://space.bilibili.com/8849682) | 2021-10-02 18:05:14 | [原视频](https://www.bilibili.com/video/BV15v411G7he/) | 标题 |
 | AI | **1:47.92** | 无改 · 单车两圈 | — | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-11-29 16:45:41 | [原视频](https://www.bilibili.com/video/BV1jh1LzTEqg/) · [2:03](https://www.bilibili.com/video/BV1jh1LzTEqg/?t=123) · [补充](https://www.bilibili.com/video/BV1s41yzaEx8/) | 原视频结算。 标题写作 1:47.93，按原视频结算取 1:47.92。无改由仓库维护者确认。 |
 | AI | **1:49.61** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人竞速 | — | [V8Context](https://space.bilibili.com/5097671) | 2026-11-27 08:28:01 | [原视频](https://www.bilibili.com/video/BV17P1WzoEbT/) | 标题 |
-| 人类 | **1:47.92** | 黑色棉花糖 V1 · 原版 · S2 · 个人 | [卡尔](https://space.bilibili.com/8849682) | [皮卡皮卡尔](https://space.bilibili.com/8849682) | 2021-10-02 18:05:14 | [原视频](https://www.bilibili.com/video/BV15v411G7he/) | 标题 |
 
 ### 太空蜿蜒跑道
 
@@ -66,8 +66,8 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:50.091** | 无改、无飞宠 · 标准 · 单车两圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [4:35](https://www.bilibili.com/video/BV16gk1zHEaM/?t=275) · [补充](https://www.bilibili.com/video/BV1CtkWz8EKE/) | 合集片头成绩卡 |
 | 人类 | **1:49.65** | 黄金风翼 V1 · 无改 · 个人 | [李宰赫](https://space.bilibili.com/3546582230240150) | [\_Ch1oe\_](https://space.bilibili.com/32952192) | 2024-12-08 22:07:30 | [原视频](https://www.bilibili.com/video/BV1TGqWYCEWR/) · [补充](https://www.bilibili.com/video/BV1CtkWz8EKE/) | 标题与结算。 无改由仓库维护者确认。 |
+| AI | **1:50.091** | 无改、无飞宠 · 标准 · 单车两圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [4:35](https://www.bilibili.com/video/BV16gk1zHEaM/?t=275) · [补充](https://www.bilibili.com/video/BV1CtkWz8EKE/) | 合集片头成绩卡 |
 
 ### 城镇公路
 
