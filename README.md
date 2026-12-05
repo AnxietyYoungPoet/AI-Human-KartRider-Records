@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:31.984** | 白骑士 · 无改 · 单车两圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-04 15:45:54 | [原视频](https://www.bilibili.com/video/BV1cSkpz4E7X/) | 标题 |
 | AI | **1:32.224** | 极影（投稿用名） · 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-02 23:31:02 | [原视频](https://www.bilibili.com/video/BV1ERkezQEGX/) · [1:41](https://www.bilibili.com/video/BV1ERkezQEGX/?t=101) · [补充](https://www.bilibili.com/video/BV1es1RzCEkK/) | 结算旁成绩卡。 发布时间对应纯享版；另有同作者早先投稿。 |
-| AI | **1:32.300** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 · KartSim | — | [小才吃啊吃](https://space.bilibili.com/680221) | 2026-11-27 07:44:20 | [原视频](https://www.bilibili.com/video/BV1pS1pzTEUT/) | 标题 |
+| AI | **1:32.300** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 · KartSim | — | [小才吃啊吃](https://space.bilibili.com/680221) | 2026-11-27 07:44:20 | [原视频](https://www.bilibili.com/video/BV1pS1pzTEUT/) · [补充](https://www.bilibili.com/video/BV13C1Bz4EXx/) | 标题 |
 | AI | **1:32.336** | 疾影 迅 · 无改 · 标准 · 单车两圈 · KartSim | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-11-25 19:04:01 | [原视频](https://www.bilibili.com/video/BV1wdyzz5Eo6/) | 标题。 简介注明 PPO。 |
 | 人类 | **1:34.05** | 疾影 迅 · 无改、带飞宠 · 标准 · 个人 | — | [丨Blitz丨](https://space.bilibili.com/5819510) | 2026-04-30 23:28:08 | [原视频](https://www.bilibili.com/video/BV13e9YBmExc/) | 标题 |
 
@@ -37,7 +37,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:36.304** | 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-03 10:28:19 | [原视频](https://www.bilibili.com/video/BV1i8k6zAE8p/) · [1:41](https://www.bilibili.com/video/BV1i8k6zAE8p/?t=101) | 结算旁成绩卡。 标题取到百分秒；本条用画面标出的实测成绩。 |
+| AI | **1:36.304** | 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-03 10:28:19 | [原视频](https://www.bilibili.com/video/BV1i8k6zAE8p/) · [1:41](https://www.bilibili.com/video/BV1i8k6zAE8p/?t=101) · [补充](https://www.bilibili.com/video/BV1evk6zfEkF/) | 结算旁成绩卡。 标题取到百分秒；本条用画面标出的实测成绩。 |
 | 人类 | **1:40.27** | 黄金风翼 V1 · 无改、无飞宠 · 个人 · 国服 | — | [Kart笑哥](https://space.bilibili.com/3546393383799080) | 2025-08-19 19:34:05 | [原视频](https://www.bilibili.com/video/BV1yFeAzSE2T/) | 标题 |
 
 ### 海盗绝壁海湾
@@ -45,13 +45,13 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:49.61** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人竞速 | — | [V8Context](https://space.bilibili.com/5097671) | 2026-11-27 08:28:01 | [原视频](https://www.bilibili.com/video/BV17P1WzoEbT/) | 标题 |
-| 人类 | **1:47.95** | 光明骑士 X · 无改 · S2 · 国服 | 麟涛 | [Kevencaz](https://space.bilibili.com/475537526) | 2019-11-19 23:14:16 | [原视频](https://www.bilibili.com/video/BV1pJ41117Wb/) | 标题 |
+| 人类 | **1:47.92** | 黑色棉花糖 V1 · 原版 · S2 · 个人 | [卡尔](https://space.bilibili.com/8849682) | [皮卡皮卡尔](https://space.bilibili.com/8849682) | 2021-10-02 18:05:14 | [原视频](https://www.bilibili.com/video/BV15v411G7he/) | 标题 |
 
 ### 太空蜿蜒跑道
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:43.367** | 无改、无飞宠 · 标准 · 单车一圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) | 合集片头成绩卡 |
+| AI | **1:43.367** | 无改、无飞宠 · 标准 · 单车一圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [补充](https://www.bilibili.com/video/BV16ekWzxEbk/) | 合集片头成绩卡 |
 | 人类 | **1:45.25** | 克洛诺斯 V1 · 无改 | [李宰赫](https://space.bilibili.com/3546582230240150) | [繁荣山丘某病院院长](https://space.bilibili.com/20348990) | 2024-12-18 10:02:29 | [原视频](https://www.bilibili.com/video/BV1LhrZYAEXC/) | 标题 |
 
 ### 工厂第五区
@@ -65,7 +65,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:50.091** | 无改、无飞宠 · 标准 · 单车两圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [4:35](https://www.bilibili.com/video/BV16gk1zHEaM/?t=275) | 合集片头成绩卡 |
+| AI | **1:50.091** | 无改、无飞宠 · 标准 · 单车两圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [4:35](https://www.bilibili.com/video/BV16gk1zHEaM/?t=275) · [补充](https://www.bilibili.com/video/BV1CtkWz8EKE/) | 合集片头成绩卡 |
 | 人类 | **1:50.33** | 黄金风翼 V1 · 无改 | [李宰赫](https://space.bilibili.com/3546582230240150) | [繁荣山丘某病院院长](https://space.bilibili.com/20348990) | 2024-11-28 00:23:41 | [原视频](https://www.bilibili.com/video/BV1SdBoYLEkV/) | 标题 |
 
 ### 城镇公路
@@ -78,8 +78,8 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:50.848** | 光明骑士 迅 · 无改 · 标准 · KartSim | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-11-29 23:53:49 | [原视频](https://www.bilibili.com/video/BV1uw1mzjEUU/) | 标题。 原帖简称「大城堡」，赛道由画面核对。 |
-| 人类 | **1:57.99** | 光明骑士 迅 · 无改 · 个人集气 | 琴书 | [CK车队官方账号](https://space.bilibili.com/3546757591992554) | 2026-12-03 00:07:12 | [原视频](https://www.bilibili.com/video/BV1Jzkqz8E8H/) | 标题。 原帖称「大城堡 秘密地下室」。 |
+| AI | **1:50.848** | 光明骑士 迅 · 无改 · 标准 · KartSim | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-11-29 23:53:49 | [原视频](https://www.bilibili.com/video/BV1uw1mzjEUU/) · [补充](https://www.bilibili.com/video/BV1fA12zdEFt/) | 标题。 原帖简称「大城堡」，赛道由画面核对。 |
+| 人类 | **1:53.67** | 克洛诺斯 V1 · 无改 | [李宰赫](https://space.bilibili.com/3546582230240150) | [繁荣山丘某病院院长](https://space.bilibili.com/20348990) | 2024-12-16 22:09:30 | [原视频](https://www.bilibili.com/video/BV1jQkgYTEv8/) | 标题 |
 
 ### 城镇公路（反向）
 
