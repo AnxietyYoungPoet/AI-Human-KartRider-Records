@@ -2,11 +2,11 @@
 
 跑跑卡丁车 AI 与人类无改成绩索引。
 
-从哔哩哔哩收录的 24 条公开完赛成绩，覆盖 12 个赛道或正反向项目。其中 12 条 AI 成绩来自 6 位 UP 主，另有 12 条人类成绩。
+从哔哩哔哩收录的 23 条公开完赛成绩，覆盖 12 个赛道或正反向项目。其中 11 条 AI 成绩来自 6 位 UP 主，另有 12 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
-只收录来源能确认车辆无改的成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。
+只收录来源能确认车辆无改的常规驾驶成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。
 
 公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls) 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。
 
@@ -20,7 +20,6 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AI | **1:22.27** | 神秘车辆（纸箱车） · 无改、无飞宠 · 个人竞速 | — | [V8Context](https://space.bilibili.com/5097671) | 2026-11-24 09:48:13 | [原视频](https://www.bilibili.com/video/BV1pwydzsEyi/) | 简介。 特殊车辆；单独看待。 |
 | AI | **1:31.984** | 白骑士 · 无改 · 单车两圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-04 15:45:54 | [原视频](https://www.bilibili.com/video/BV1cSkpz4E7X/) | 标题 |
 | AI | **1:32.224** | 极影（投稿用名） · 无改、无飞宠 · 单车两圈 | — | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-02 23:31:02 | [原视频](https://www.bilibili.com/video/BV1ERkezQEGX/) · [1:41](https://www.bilibili.com/video/BV1ERkezQEGX/?t=101) · [补充](https://www.bilibili.com/video/BV1es1RzCEkK/) | 结算旁成绩卡。 发布时间对应纯享版；另有同作者早先投稿。 |
 | AI | **1:32.300** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 · KartSim | — | [小才吃啊吃](https://space.bilibili.com/680221) | 2026-11-27 07:44:20 | [原视频](https://www.bilibili.com/video/BV1pS1pzTEUT/) | 标题 |
@@ -60,7 +59,7 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:10.186** | 无改、无飞宠 · 标准 · 单车一圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [3:11](https://www.bilibili.com/video/BV16gk1zHEaM/?t=191) | 合集片头成绩卡 |
-| 人类 | **1:12.92** | 黑色甲虫 V1 · 无改 | [\_WAKER\_](https://space.bilibili.com/30682427) | [\_WAKER\_](https://space.bilibili.com/30682427) | 2024-12-30 19:04:02 | [原视频](https://www.bilibili.com/video/BV1rP63Y3EN5/) | 标题 |
+| 人类 | **1:11.59** | 诛仙四剑 · 原版 · 个人 | [卡尔](https://space.bilibili.com/3691006107060382) | [跑跑卡丁车卡尔Karl](https://space.bilibili.com/3691006107060382) | 2026-01-31 18:02:38 | [原视频](https://www.bilibili.com/video/BV1QU61BmEfv/) · [补充](https://www.bilibili.com/video/BV16UknzEEW6/) | 标题 |
 
 ### 沙漠旋转工地
 

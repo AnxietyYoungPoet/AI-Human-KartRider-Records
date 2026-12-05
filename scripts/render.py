@@ -142,7 +142,7 @@ def readme(records):
         "[CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · "
         "[纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)",
         "",
-        "只收录来源能确认车辆无改的成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。"
+        "只收录来源能确认车辆无改的常规驾驶成绩。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。"
         "AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。",
         "",
         "公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls)"
