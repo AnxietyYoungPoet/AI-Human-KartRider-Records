@@ -1,7 +1,7 @@
 # 待核对线索
 
-以下投稿明确标注无改，精确成绩待核对，暂不进入成绩表。
+以下投稿的成绩或车辆条件仍待核对。
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
-| 城镇高速公路 · AI · 国服客户端 | [5tar1ight](https://space.bilibili.com/2416293) | 2026-12-05 15:24:45 | [原视频](https://www.bilibili.com/video/BV1oekhzBE5H/) | 简介描述了进度，当前预览无法确认实际完赛成绩。 |
+| 城镇高速公路 · AI · 国服客户端 | [5tar1ight](https://space.bilibili.com/2416293) | 2026-12-05 15:24:45 | [原视频](https://www.bilibili.com/video/BV1oekhzBE5H/) | 投稿标注无改。完赛成绩和飞宠状态待核对。 |

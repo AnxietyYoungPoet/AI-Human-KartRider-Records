@@ -48,11 +48,8 @@ def validate(records):
             raise ValueError(f"Bad source precision in {record}")
         if record["kind"] not in ("AI", "人类") or record["game"] not in GAMES:
             raise ValueError(f"Unknown category in {record}")
-        setup = (record["setup"] or "").split("、")
-        if setup[0] not in ("无改", "原版") or any(
-            "改" in item and item != "无改" for item in setup
-        ):
-            raise ValueError(f"Vehicle must be documented as unmodified in {record}")
+        if record["setup"] not in ("无改、无飞宠", "原版、无飞宠"):
+            raise ValueError(f"Vehicle must be unmodified and run without a flying pet in {record}")
         if record["kind"] == "人类":
             group = (record["game"], record["track"])
             if group in human_tracks:
@@ -134,7 +131,7 @@ def readme(records):
     text = [
         "# AI-Human-KartRider-Records",
         "",
-        "跑跑卡丁车 AI 与人类无改成绩索引。",
+        "跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。",
         "",
         f"从哔哩哔哩收录的 {len(records)} 条公开完赛成绩，覆盖 {tracks} 个赛道或正反向项目。"
         f"其中 {counts['AI']} 条 AI 成绩来自 {ai_uploaders} 位 UP 主，另有 {counts['人类']} 条人类成绩。",
@@ -142,9 +139,9 @@ def readme(records):
         "[CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · "
         "[纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)",
         "",
-        "只收录来源能确认车辆无改的常规驾驶成绩。各赛道按用时从短到长排列。"
+        "只收录车辆无改、无飞宠的常规驾驶成绩。各赛道按用时从短到长排列。"
         "人类在同一游戏、同一赛道及方向只保留已核对的最快一条。"
-        "AI 保留多条。同赛道的车辆、飞宠、速度档、模式和运行环境仍可能不同，条件在表中注明。",
+        "AI 保留多条。同赛道的车辆、速度档、模式和运行环境仍可能不同，条件在表中注明。",
         "",
         "公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls)"
         " 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。",
