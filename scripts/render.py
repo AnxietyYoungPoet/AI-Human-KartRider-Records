@@ -46,7 +46,7 @@ def validate(records):
             raise ValueError(f"time_ms differs from display time in {record}")
         if record["precision_ms"] != (10 if len(decimal) == 2 else 1):
             raise ValueError(f"Bad source precision in {record}")
-        if record["kind"] not in ("AI", "人类", "TAS") or record["game"] not in GAMES:
+        if record["kind"] not in ("AI", "人类") or record["game"] not in GAMES:
             raise ValueError(f"Unknown category in {record}")
         if record["setup"] not in ("无改、无飞宠", "原版、无飞宠"):
             raise ValueError(f"Vehicle must be unmodified and run without a flying pet in {record}")
@@ -131,19 +131,17 @@ def readme(records):
     text = [
         "# AI-Human-KartRider-Records",
         "",
-        "跑跑卡丁车 AI、人类与 TAS 无改、无飞宠成绩索引。",
+        "跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。",
         "",
         f"从哔哩哔哩收录的 {len(records)} 条公开完赛成绩，覆盖 {tracks} 个赛道或正反向项目。"
-        f"其中 {counts['AI']} 条 AI 成绩来自 {ai_uploaders} 位 UP 主，"
-        f"另有 {counts['人类']} 条人类成绩和 {counts['TAS']} 条 TAS 成绩。",
+        f"其中 {counts['AI']} 条 AI 成绩来自 {ai_uploaders} 位 UP 主，另有 {counts['人类']} 条人类成绩。",
         "",
         "[CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · "
         "[纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)",
         "",
         "只收录车辆无改、无飞宠的常规驾驶成绩。各赛道按用时从短到长排列。"
         "人类在同一游戏、同一赛道及方向只保留已核对的最快一条。"
-        "AI 和 TAS 可保留多条。TAS 使用离线生成的帧级输入。"
-        "同赛道的车辆、速度档、模式和运行环境仍可能不同，条件在表中注明。",
+        "AI 可保留多条。同赛道的车辆、速度档、模式和运行环境仍可能不同，条件在表中注明。",
         "",
         "公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls)"
         " 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。",

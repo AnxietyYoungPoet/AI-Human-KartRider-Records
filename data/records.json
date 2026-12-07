@@ -117,7 +117,7 @@
   {
     "game": "跑跑卡丁车端游规则",
     "track": "城镇高速公路",
-    "kind": "TAS",
+    "kind": "AI",
     "time": "1:31.536",
     "time_ms": 91536,
     "precision_ms": 1,
@@ -135,7 +135,7 @@
     "evidence": "分 P 标题与结算",
     "video_at_seconds": 104,
     "other_video": "https://www.bilibili.com/video/BV1HfCGzYECW/",
-    "note": "结算显示 1:31.53，毫秒取自分 P 标题。作者注明离线算法生成帧级输入。无改按维护者确认收录，画面未见飞宠。"
+    "note": "结算显示 1:31.53，毫秒取自分 P 标题。AI 离线搜索生成帧级输入（TAS）。无改按维护者确认收录，画面未见飞宠。"
   },
   {
     "game": "跑跑卡丁车端游规则",
