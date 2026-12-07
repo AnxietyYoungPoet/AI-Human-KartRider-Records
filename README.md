@@ -1,12 +1,12 @@
 # AI-Human-KartRider-Records
 
-跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
+跑跑卡丁车 AI、人类与 TAS 无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 32 条公开完赛成绩，覆盖 14 个赛道或正反向项目。其中 18 条 AI 成绩来自 9 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 33 条公开完赛成绩，覆盖 14 个赛道或正反向项目。其中 18 条 AI 成绩来自 9 位 UP 主，另有 14 条人类成绩和 1 条 TAS 成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
-只收录车辆无改、无飞宠的常规驾驶成绩。各赛道按用时从短到长排列。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 保留多条。同赛道的车辆、速度档、模式和运行环境仍可能不同，条件在表中注明。
+只收录车辆无改、无飞宠的常规驾驶成绩。各赛道按用时从短到长排列。人类在同一游戏、同一赛道及方向只保留已核对的最快一条。AI 和 TAS 可保留多条。TAS 使用离线生成的帧级输入。同赛道的车辆、速度档、模式和运行环境仍可能不同，条件在表中注明。
 
 公开投稿可能有遗漏。欢迎提 [PR（MR）](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/pulls) 或 [Issue](https://github.com/AnxietyYoungPoet/AI-Human-KartRider-Records/issues/new/choose) 补充记录或纠错。
 
@@ -14,12 +14,13 @@
 
 ## 跑跑卡丁车端游规则
 
-包括可确认的官方客户端投稿、按端游规则进行的 KartSim 实验，以及未明确运行环境的来源。
+包括可确认的官方客户端投稿、按端游规则进行的模拟器实验，以及未明确运行环境的来源。
 
 ### 城镇高速公路
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| TAS | **1:31.536** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 · 本地网页模拟器 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-07 09:28:02 | [原视频](https://www.bilibili.com/video/BV1n7kSzAESY/?p=1) · [1:44](https://www.bilibili.com/video/BV1n7kSzAESY/?p=1&t=104) · [补充](https://www.bilibili.com/video/BV1HfCGzYECW/) | 分 P 标题与结算。 结算显示 1:31.53，毫秒取自分 P 标题。作者注明离线算法生成帧级输入。无改按维护者确认收录，画面未见飞宠。 |
 | AI | **1:31.888** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-05 23:56:00 | [原视频](https://www.bilibili.com/video/BV11UCcz6EBh/) · [1:40](https://www.bilibili.com/video/BV11UCcz6EBh/?t=100) · [补充](https://www.bilibili.com/video/BV1ebCgzLENq/) | 标题与简介。 结算显示 1:31.88。简介注明手动 EX、首圈 46.656 秒、第二圈 45.232 秒，同屏幽灵车为上期回放。 |
 | AI | **1:31.968** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-05 18:48:00 | [原视频](https://www.bilibili.com/video/BV1XykYzzE4v/) · [1:40](https://www.bilibili.com/video/BV1XykYzzE4v/?t=100) | 标题与简介。 结算显示 1:31.96。简介注明首圈 46.688 秒、第二圈 45.280 秒。视频画面未见飞宠。 |
 | AI | **1:31.984** | 白骑士 · 无改、无飞宠 · 单车两圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-04 15:45:54 | [原视频](https://www.bilibili.com/video/BV1cSkpz4E7X/) | 标题。 视频画面未见飞宠。 |
