@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 33 条公开完赛成绩，覆盖 14 个赛道或正反向项目。其中 19 条 AI 成绩来自 10 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 34 条公开完赛成绩，覆盖 14 个赛道或正反向项目。其中 20 条 AI 成绩来自 10 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -71,6 +71,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:47.088** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-08 09:22:43 | [原视频](https://www.bilibili.com/video/BV15AkZz1ES6/) · [1:54](https://www.bilibili.com/video/BV15AkZz1ES6/?t=114) | 标题与结算。 结算显示 1:47.08、碰撞 0 次，毫秒取自标题。AI 离线搜索生成帧级输入，使用 KartSim 原厂物理。首圈 54.864 秒，第二圈 52.224 秒。同屏幽灵为上一版 1:48.784。 |
 | AI | **1:48.784** | 白骑士 · 无改、无飞宠 · 单车两圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-06 21:36:56 | [原视频](https://www.bilibili.com/video/BV1aaCgzVEtf/) · [1:55](https://www.bilibili.com/video/BV1aaCgzVEtf/?t=115) · [补充](https://www.bilibili.com/video/BV1DBCgzuEX7/) | 标题与简介。 结算显示 1:48.78、碰撞 0 次。KartSim 原厂物理，首圈 55.520 秒，第二圈 53.264 秒。画面未见飞宠，同屏幽灵为历史 AI 回放 1:49.168。 |
 | 人类 | **1:49.17** | 无改、无飞宠 · 个人 | [李宰赫](https://space.bilibili.com/3546582230240150) | [\_Ch1oe\_](https://space.bilibili.com/32952192) | 2026-05-22 20:13:26 | [原视频](https://www.bilibili.com/video/BV1YkG86uE4G/) · [1:59](https://www.bilibili.com/video/BV1YkG86uE4G/?t=119) · [补充](https://www.bilibili.com/video/BV1DBCgzuEX7/) | 原视频结算。 原视频未单独标注无改，按李宰赫成绩的收录口径处理。视频画面未见飞宠。 |
 | AI | **1:50.091** | 无改、无飞宠 · 标准 · 单车两圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [4:35](https://www.bilibili.com/video/BV16gk1zHEaM/?t=275) · [补充](https://www.bilibili.com/video/BV1CtkWz8EKE/) | 合集片头成绩卡 |
