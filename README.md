@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 37 条公开完赛成绩，覆盖 14 个赛道或正反向项目。其中 23 条 AI 成绩来自 11 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 41 条公开完赛成绩，覆盖 16 个赛道或正反向项目。其中 27 条 AI 成绩来自 11 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -36,6 +36,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:04.480** | 黄金风翼 V1 · 无改、无飞宠 · 标准 · 单车一圈 · KartSim | — | [foreflying](https://space.bilibili.com/12295442) | 2026-12-09 22:40:56 | [原视频](https://www.bilibili.com/video/BV12XCqzCETM/) · [1:12](https://www.bilibili.com/video/BV12XCqzCETM/?t=72) · [补充](https://www.bilibili.com/video/BV1PBNJzoEZm/) | 简介与结算。 简介注明精确成绩，结算显示 1:04.48、碰撞 0 次。AI 离线搜索生成帧级输入，使用 KartSim 原厂物理。 |
 | AI | **1:05.182** | 无改、无飞宠 · 标准 · 单车一圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-04 10:07:33 | [原视频](https://www.bilibili.com/video/BV16gk1zHEaM/) · [1:53](https://www.bilibili.com/video/BV16gk1zHEaM/?t=113) · [补充](https://www.bilibili.com/video/BV1wWkyz9EoK/) | 合集片头成绩卡。 同作者于 2026-12-03 18:56:25 首发矿山视频，结算显示 1:05.18。毫秒取自四图合集。 |
 | 人类 | **1:05.98** | 无改、无飞宠 · 计时 | [李宰赫](https://space.bilibili.com/3546582230240150) | [LiZaiHe李宰赫](https://space.bilibili.com/3546582230240150) | 2025-06-19 01:09:57 | [原视频](https://www.bilibili.com/video/BV1PBNJzoEZm/) · [补充](https://www.bilibili.com/video/BV1UDkkz4ErA/) | 标题与结算。 无改由仓库维护者确认。视频画面未见飞宠。 |
 
@@ -103,7 +104,14 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:59.984** | 残破玩偶宝宝 迅 · 无改、无飞宠 · 单车两圈 · KartSim | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-09 00:00:30 | [原视频](https://www.bilibili.com/video/BV1CkCbzEE1n/) · [2:07](https://www.bilibili.com/video/BV1CkCbzEE1n/?t=127) · [补充](https://www.bilibili.com/video/BV1wMCbzkEKq/) | 标题、简介与结算。 作者注明使用 KartSim 默认车辆数据和部件。结算显示碰撞 2 次，画面未见飞宠。 |
 | 人类 | **2:01.85** | 无改、无飞宠 · 个人 | [李宰赫](https://space.bilibili.com/3546582230240150) | [LiZaiHe李宰赫](https://space.bilibili.com/3546582230240150) | 2026-12-06 23:24:02 | [原视频](https://www.bilibili.com/video/BV1ygCgztELz/) · [2:14](https://www.bilibili.com/video/BV1ygCgztELz/?t=134) · [补充](https://www.bilibili.com/video/BV1oTkDzZE1D/) | 原视频结算。 所说的同屏对照标注车手为李宰赫。按李宰赫成绩的收录口径处理无改，画面未见飞宠。 |
+
+### 森林崎岖下山道
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:26.944** | 光明骑士 迅 · 无改、无飞宠 · 高速 · 单车一圈 · KartSim | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-09 15:27:09 | [原视频](https://www.bilibili.com/video/BV1LRCizWE2e/) · [1:35](https://www.bilibili.com/video/BV1LRCizWE2e/?t=95) · [补充](https://www.bilibili.com/video/BV1eZCizHE8Q/) | 标题、简介与结算。 作者注明由 PPO 和 Rust 物理搜索训练，在 KartSim 原生物理下复验。无改按维护者确认收录，画面未见飞宠。结算显示碰撞 5 次。 |
 
 ### 沙漠旋转工地（反向）
 
@@ -116,6 +124,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 人类 | **1:48.52** | 无改、无飞宠 · 计时 | [李宰赫](https://space.bilibili.com/3546582230240150) | [萌化局局长o](https://space.bilibili.com/301596) | 2025-05-25 13:35:47 | [原视频](https://www.bilibili.com/video/BV1dmjMzgEMs/) · [5:52](https://www.bilibili.com/video/BV1dmjMzgEMs/?t=352) | 标题与结算。 原视频未单独标注无改，按李宰赫成绩的收录口径处理。视频画面未见飞宠。 |
+
+### 矿山 采矿区捷径
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:22.988** | 无改、无飞宠 · 标准 · 单车三圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-09 08:03:35 | [原视频](https://www.bilibili.com/video/BV15xCYz2EfW/) · [1:34](https://www.bilibili.com/video/BV15xCYz2EfW/?t=94) · [补充](https://www.bilibili.com/video/BV13cCvzrEVx/) | 标题、简介与结算。 结算显示 1:22.98、碰撞 0 次，毫秒取自标题。简介注明无改、无飞宠。 |
 
 ### 黄金文明 黄金坐标
 
