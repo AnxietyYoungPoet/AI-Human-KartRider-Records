@@ -4,6 +4,14 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 冰山滑雪场（对照称冰河滑雪场） · AI · 2:02.400 | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-10 09:39:16 | [原视频 2:13](https://www.bilibili.com/video/BV12jCjzmEz2/?t=133) · [同屏对照](https://www.bilibili.com/video/BV1gxCLzXEzn/) | 疾影迅、两圈，标题为 2:02.400，结算显示 2:02.40、撞击 1 次。作者注明本地网页模拟器离线搜索生成帧级输入（TAS），画面未见飞宠。车辆改装条件及速度档待核对，不因同作者同车继承其他赛道配置。 |
+| 森林哀歌绝壁 · AI · 1:44.62 | [\_WAKER\_](https://space.bilibili.com/30682427) | 2026-12-10 18:39:58 | [原视频 1:45](https://www.bilibili.com/video/BV1abCJzTEqc/?t=105) · [同屏对照](https://www.bilibili.com/video/BV1C4CEzUEEe/) | 标题与两圈结算一致，结算显示撞击 2 次，画面未见飞宠。车型、无改条件、速度档与运行环境待核对。 |
+| 城镇高速公路 · AI · 1:31.808 | [跑跑AI车库](https://space.bilibili.com/402099035) | 2026-12-10 20:25:10 | [原视频 1:42](https://www.bilibili.com/video/BV1EjCJzLENW/?t=102) | 简介注明疾影迅、蒸馏学习，两圈结算为 1:31.80、撞击 0 次，毫秒取自标题与简介。画面未见飞宠，车辆改装条件、速度档与运行环境待核对。 |
+| 城镇高速公路 · AI · 1:37.21 | [跑跑AI车库](https://space.bilibili.com/402099035) | 2026-12-10 00:12:32 | [原视频 1:48](https://www.bilibili.com/video/BV1kpCqzNEtv/?t=108) | 两圈结算为 1:37.21、撞击 0 次。车型标签为疾影迅，画面未见飞宠；车辆改装条件、速度档、运行环境及是否为已有跑法加注解的复用录像待核对。 |
+| 城镇高速公路 · AI · 1:57.80 | [shihgg](https://space.bilibili.com/13454316) | 2026-12-10 22:47:10 | [原视频 2:04](https://www.bilibili.com/video/BV1r8CEz2EWp/?t=124) | 尖峰 PRO、L3、两圈，结算显示 1:57.80、撞击 0 次。作者注明 KartSim（kartweb.app、国服数据复刻）并禁用 link，画面未见飞宠。车辆改装条件待核对。 |
+| 赛道9 · AI · 0:43.90（标题 0:43.92） | [闪光的肉蘑菇](https://space.bilibili.com/294965827) | 2026-12-10 23:16:10 | [原视频 0:56](https://www.bilibili.com/video/BV1k3CHz4EUr/?t=56) | 标题注明光明骑士迅，单圈结算为 0:43.90、撞击 1 次，与标题 43秒92 不同，暂以结算记线索。画面有 SIM 标记、未见飞宠；车辆改装条件、速度档、模拟器名称及两种读数差异待核对。 |
+| 森林游击场 · AI · 滚筒 1:33.07／天马 1:38.19 | [魏纨绔](https://space.bilibili.com/627753914) | 2026-12-10 20:15:28 | [原视频 1:51](https://www.bilibili.com/video/BV1swCJzREUR/?t=111) | 同一视频内两条独立三圈完赛，结算约 1:51 与 3:30，分别为 1:33.07 和 1:38.19；标题第二条写作 1:38.2。无改、无飞宠条件、正式车名、速度档及运行环境待核对。首段开头是片段，采用后面的完整跑法与结算。 |
+| 龙之运河 · 手游 AI 线索 · 标题 1:48.22 | [彼岸彼岸此岸](https://space.bilibili.com/16123298) | 2026-12-10 00:54:59 | [原视频](https://www.bilibili.com/video/BV1NAC6z1Egq/) | 标题称「克劳德姐姐」且标签为 ai，画面为两圈手游录像，片头已在计时中、片尾接近终点但未展示可读结算。需确认确由 AI 驾驶而非娱乐标题，并核对完赛、车型、改装、飞宠、速度档与运行环境。 |
 | 森林发夹 · AI · 2:02.208 | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-08 22:16:11 | [原视频 2:14](https://www.bilibili.com/video/BV1zXCbzrERN/?t=134) | 标题为 2:02.208，结算显示 2:02.20。作者注明本地模拟器及类人按键限制。车辆改装条件待核对。 |
 | 城镇高速公路 · AI · 1:52.84 | [shihgg](https://space.bilibili.com/13454316) | 2026-12-08 21:39:15 | [AI 完整视频](https://www.bilibili.com/video/BV1U5C8z4E9X/?p=2) | 作者注明熊猫 PRO、国服 L2 物理复刻模拟器。车辆改装条件待核对。 |
 | 冒险岛 拉克兰噩梦时间塔 · AI · 1:37.45 | [四夕一大_](https://space.bilibili.com/7881983) | 2026-12-08 13:18:19 | [原视频 1:48](https://www.bilibili.com/video/BV19hkfz5EyU/?t=108) · [同屏对照](https://www.bilibili.com/video/BV1SBkfzzEER/) | 疾影迅，标题与结算为 1:37.45，分 P 名写作 1:37.456。车辆改装条件待核对。 |
