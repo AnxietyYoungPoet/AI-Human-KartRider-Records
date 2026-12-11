@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 44 条公开完赛成绩，覆盖 17 个赛道或正反向项目。其中 30 条 AI 成绩来自 14 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 46 条公开完赛成绩，覆盖 18 个赛道或正反向项目。其中 32 条 AI 成绩来自 14 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -20,6 +20,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:30.984** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 单车两圈 · KartSim（Kartweb） | — | [酷奇今天吃什么](https://space.bilibili.com/384003045) | 2026-12-11 17:17:48 | [原视频](https://www.bilibili.com/video/BV1YoCszpEBn/) · [1:39](https://www.bilibili.com/video/BV1YoCszpEBn/?t=99) | 原标题、冲线与原厂配置画面。 冲线前计时显示 1:30.97，随后切到原厂配置。精确成绩取自标题。配置画面注明光明骑士迅原厂、禁止改装、标准速度、个人赛两圈，画面未见飞宠。简介署名程霜528训练、投稿者修改路线。程霜528在评论中确认以 TAS、强化学习和 PPO 生成指法，上传至 Kartweb AI 榜，时间步长 8 ms。 |
 | AI | **1:31.080** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [酷奇今天吃什么](https://space.bilibili.com/384003045) | 2026-12-10 19:27:07 | [原视频](https://www.bilibili.com/video/BV1MiCJzaESy/?p=1) · [1:40](https://www.bilibili.com/video/BV1MiCJzaESy/?p=1&t=100) · [补充](https://www.bilibili.com/video/BV1T7CEzdEv9/) | 标题、冲线与原厂配置画面。 标题称白骑士无改标准，P1 片尾明确显示「光明骑士 迅（原厂）」、标准速度、个人赛、2 圈及禁止改装；画面未见飞宠。成绩精度取自标题与 P1 名称；简介署名训练为程霜528、路线改进为投稿者。模拟环境名称未明确。P2 为对比视频，仅作补充；所说同屏对照字幕写作 1:31.09，与标题不同，保留原投稿 1:31.080。 |
 | AI | **1:31.48** | 无改、无飞宠 · 标准 · 单车两圈 | — | [oMYSTICo](https://space.bilibili.com/472266312) | 2026-12-08 18:32:30 | [原视频](https://www.bilibili.com/video/BV1FJCczhE74/) · [1:43](https://www.bilibili.com/video/BV1FJCczhE74/?t=103) | 标题与结算。 画面显示标准速度、个人计时。无改按维护者确认收录，画面未见飞宠。 |
 | AI | **1:31.516** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [zhenyuMax](https://space.bilibili.com/452128900) | 2026-12-10 17:59:54 | [原视频](https://www.bilibili.com/video/BV1qeCjzKE83/) · [1:42](https://www.bilibili.com/video/BV1qeCjzKE83/?t=102) | 标题、简介与结算。 简介注明国服标准速度、无改无宠，使用 PPO 强化学习与 AI + TAS 帧级极限搜索生成输入，限制 60Hz 纯键盘操作；运行环境名称未明确。结算显示 1:31.51、撞击 1 次，毫秒取自标题与简介。 |
@@ -132,6 +133,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:22.988** | 无改、无飞宠 · 标准 · 单车三圈 | — | [Gamage\_bili](https://space.bilibili.com/3707052421549026) | 2026-12-09 08:03:35 | [原视频](https://www.bilibili.com/video/BV15xCYz2EfW/) · [1:34](https://www.bilibili.com/video/BV15xCYz2EfW/?t=94) · [补充](https://www.bilibili.com/video/BV13cCvzrEVx/) | 标题、简介与结算。 结算显示 1:22.98、碰撞 0 次，毫秒取自标题。简介注明无改、无飞宠。 |
+
+### 童话世界 彩虹之门
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:53.856** | 无改、无飞宠 · 标准 · 单车两圈 · 模拟器（名称未注明） | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-11 07:00:00 | [原视频](https://www.bilibili.com/video/BV1zrCpzRE4Z/) · [2:06](https://www.bilibili.com/video/BV1zrCpzRE4Z/?t=126) · [补充](https://www.bilibili.com/video/BV1k7CWzcEWN/) | 标题、简介与结算。 两圈结算显示 1:53.85、撞击 5 次，毫秒取自标题。标题写「疾影无改」，简介写「光骑讯原版无改」，两处均注明无改，车型待核对。简介注明标准速度及 AI 离线搜索最优按键序列。画面有 SIM 标记，未见飞宠。 |
 
 ### 黄金文明 黄金坐标
 
