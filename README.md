@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 46 条公开完赛成绩，覆盖 18 个赛道或正反向项目。其中 32 条 AI 成绩来自 14 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 48 条公开完赛成绩，覆盖 20 个赛道或正反向项目。其中 34 条 AI 成绩来自 14 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -97,6 +97,12 @@
 | AI | **1:50.848** | 光明骑士 迅 · 无改、无飞宠 · 标准 · KartSim | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-11-29 23:53:49 | [原视频](https://www.bilibili.com/video/BV1uw1mzjEUU/) · [补充](https://www.bilibili.com/video/BV1fA12zdEFt/) | 标题。 原帖简称「大城堡」，赛道由画面核对。视频画面未见飞宠。 |
 | 人类 | **1:52.17** | 先驱者 迅 · 无改、无飞宠 · 计时 | [KartFinalBoss](https://space.bilibili.com/3546841893308837) | [KartFinalBoss](https://space.bilibili.com/3546841893308837) | 2026-01-18 13:17:30 | [原视频](https://www.bilibili.com/video/BV17hkWBBEo8/) · [补充](https://www.bilibili.com/video/BV1fA12zdEFt/) | 标题与结算。 无改由仓库维护者确认。视频画面未见飞宠。 |
 
+### 冰山滑雪场
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:59.95** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 · 实机录制（客户端未注明） | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-12 22:30:28 | [原视频](https://www.bilibili.com/video/BV1VhyNzYEps/) · [2:12](https://www.bilibili.com/video/BV1VhyNzYEps/?t=132) | 标题、简介与结算。 起跑画面写作「冰河滑雪场」，标准速度、个人计时两圈。标题注明疾影迅无改，简介注明实机录制。画面未见飞宠，结算与标题一致，撞击 1 次。 |
+
 ### 城镇公路（反向）
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
@@ -127,6 +133,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 人类 | **1:48.52** | 无改、无飞宠 · 计时 | [李宰赫](https://space.bilibili.com/3546582230240150) | [萌化局局长o](https://space.bilibili.com/301596) | 2025-05-25 13:35:47 | [原视频](https://www.bilibili.com/video/BV1dmjMzgEMs/) · [5:52](https://www.bilibili.com/video/BV1dmjMzgEMs/?t=352) | 标题与结算。 原视频未单独标注无改，按李宰赫成绩的收录口径处理。视频画面未见飞宠。 |
+
+### 深渊之都 地平线
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:17.088** | 诛仙四剑讯 · 无改、无飞宠 · 标准 · 单车两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-12 20:14:49 | [原视频](https://www.bilibili.com/video/BV1Kfywz2E1v/) · [1:29](https://www.bilibili.com/video/BV1Kfywz2E1v/?t=89) | 标题、简介与结算。 标题注明诛仙无改，车型照录简介「诛仙四剑讯原版无改」。简介注明标准速度，AI 离线搜索最优按键序列。两圈结算显示 1:17.08、撞击 1 次，毫秒取自标题。画面未见飞宠。 |
 
 ### 矿山 采矿区捷径
 
