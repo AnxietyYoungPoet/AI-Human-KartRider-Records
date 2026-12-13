@@ -4,6 +4,14 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 城镇高速公路 · AI · 1:30.67 | [whoiszero\_](https://space.bilibili.com/19971959) | 2026-12-13 01:19:25 | [原视频 1:41](https://www.bilibili.com/video/BV1wjyTzDEGo/?t=101) | 疾影迅、标准速度、个人计时两圈。标题与结算一致，零撞击，未见飞宠。需核对改装及运行环境。 |
+| 城镇高速公路 · AI · 1:30.712 | [是安德鲁呀](https://space.bilibili.com/386875653) | 2026-12-13 13:44:31 | [原视频 1:40](https://www.bilibili.com/video/BV1wgCkzUEfR/?t=100) | 光明骑士迅、标准速度、个人计时两圈。简介注明 KartSim 和最佳成绩，画面标注 Infron.AI，冲线处结束，未见飞宠。需核对改装和最终结算。 |
+| 城镇高速公路 · AI · 1:44.54 | [Kart星云](https://space.bilibili.com/355881617) | 2026-12-13 13:54:34 | [原视频 1:52](https://www.bilibili.com/video/BV1cGCkz7Eub/?t=112) | 天浪 SR-SE、L2、两圈，复古实机录制。简介署名 AI 训练作者 SmallHyun。结算与标题一致，未见飞宠，需核对改装。 |
+| 冰河 冰峰裂谷 · AI · 1:28.16 | [28岁老登儿](https://space.bilibili.com/33118552) | 2026-12-13 15:48:10 | [原视频 1:38](https://www.bilibili.com/video/BV1jTC1z7EiZ/?t=98) | 疾影迅、标准速度、个人计时三圈。简介注明本地模拟器，结算零撞击、加速 27 次，未见飞宠。需核对改装和模拟器名称。 |
+| 龙行华夏 天门山奇观之旅 · AI · 1:21.248（结算 1:21.23） | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-12-13 19:39:26 | [原视频 1:33](https://www.bilibili.com/video/BV1hkC2zGEzS/?t=93) · [李宰赫同屏对照](https://www.bilibili.com/video/BV1NVC2zAEWW/) | 光明骑士迅、国服标准速度、个人计时单圈。简介注明无飞宠、KartSim 离线搜索走线与按键，标题及对照写作 1:21.24。需核对改装及计时差异。 |
+| 龙行华夏 武当山道之韵 · AI · 1:24.592（结算 1:24.57） | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-12-13 19:41:20 | [原视频 1:37](https://www.bilibili.com/video/BV1deC2zmEPk/?t=97) | 黄金风翼 V1、国服标准速度、个人计时单圈。简介注明无飞宠、KartSim 离线模拟器，沿用上期车辆，更换训练方案。两期均需核对改装及计时差异。 |
+| 城镇高速公路 · AI · 1:30.96 | [EnixB](https://space.bilibili.com/752160) | 2026-12-13 19:58:55 | [原视频 1:40](https://www.bilibili.com/video/BV1xXC2zvEfb/?t=100) | 光明骑士迅、标准速度、个人计时两圈，ReKartArena 客户端回放。标题写作 1:30.960，片尾上栏为 1:30.968。首圈 46.11、加速 32 次，与 12 月 11 日 oMYSTICo 的 46.13、28 次不同。未见飞宠，需核对改装、毫秒读数及与 12 月 12 日同成绩试玩录像的关系。 |
+| 城镇高速公路 · AI · 1:30.512 | [是安德鲁呀](https://space.bilibili.com/386875653) | 2026-12-13 21:58:19 | [原视频 1:43](https://www.bilibili.com/video/BV1Z1C1znE1c/?t=103) | KartSim、标准速度、个人计时两圈。片尾提交成功提示与简介一致，AI 榜首为 Infron.AI 的光明骑士迅，画面未见飞宠。配置区「原厂」对应疾影迅，需核对本次光明骑士迅是否无改。 |
 | 海盗绝壁海湾 · AI · 1:46.912（结算 1:46.89） | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-12-12 00:02:12 | [原视频 1:57](https://www.bilibili.com/video/BV155CozGEi6/?t=117) | 疾影迅、标准速度、个人计时两圈。简介分圈 54.208 和 52.704，结算零撞击，未见飞宠。未明确沿用上次配置，需核对改装、计时差异及运行环境。 |
 | 冰山滑雪场 · AI · 2:00.848 | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-12 09:54:12 | [原视频 2:12](https://www.bilibili.com/video/BV1qQCfz9EaQ/?t=132) | 画面称冰河滑雪场，疾影迅、标准速度、个人计时两圈，结算 2:00.84。简介注明本地网页模拟器离线回放，算法生成帧级输入（TAS）。后半与上期对照，[多图对照](https://www.bilibili.com/video/BV1G8yAzxEPF/?t=31) 也引用本次成绩。未见飞宠，需核对无改。 |
 | 森林游击场 · AI · 1:33.82 | [魏纨绔](https://space.bilibili.com/627753914) | 2026-12-12 11:59:48 | [原视频 1:52](https://www.bilibili.com/video/BV1ynywzkEYK/?t=112) | 0:11 起成绩卡注明油漆滚筒 V1、48ms 拟人实跑，标准速度、个人计时三圈，结算零撞击。需核对改装、绿色跟随装备是否为飞宠及运行环境。 |
