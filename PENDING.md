@@ -4,6 +4,13 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 海盗缝合图 · AI 线索 · 3:00.808 | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-15 08:40:44 | [原视频 3:12](https://www.bilibili.com/video/BV1JxUPzQEoB/?t=192) | 单圈实跑成绩卡为 3:00.808，结算 3:00.80，撞击 0 次。画面未见飞宠，需确认 AI 操作来源、拼接赛道名称、车型、改装、速度及运行环境。 |
+| 冰河破碎雪原 · AI · 1:38.12 | [28岁老登儿](https://space.bilibili.com/33118552) | 2026-12-15 11:00:00 | [原视频 1:47](https://www.bilibili.com/video/BV1w7UFzrEF3/?t=107) | 疾影迅、KartSim、标准速度、个人计时两圈，与八次历史跑法同场。结算撞击 5 次、加速 31 次，与简介一致，未见飞宠。需核对改装。 |
+| 城镇高速公路 · AI 训练对照 | [快活林11](https://space.bilibili.com/321646895) | 2026-12-15 13:58:01 | [原视频 1:40](https://www.bilibili.com/video/BV1hhUNzTEPg/?t=100) | 上屏标注训练后 1:40，下屏标注首次 2:12，未见可读结算。需核对完整跑法、精确完赛成绩、圈数、车型、改装、飞宠、速度及运行环境。 |
+| 城镇高速公路 · AI · 1:42.99 | [SmallHyun](https://space.bilibili.com/12596076) | 2026-12-15 15:51:10 | [原视频 1:51](https://www.bilibili.com/video/BV1VyUPzzEwy/?t=111) · [SSS 同屏对照](https://www.bilibili.com/video/BV1ozUKzSE4r/) | 天浪 SR-SE、L2 个人两圈，复古实机录制。简介提及 AI 训练，所说的对照上屏署名 SmallHyun，结算与原片一致。画面未见飞宠，需核对改装。 |
+| 太空蜿蜒跑道 · AI · 1:39.98 | [phc981112](https://space.bilibili.com/229889283) | 2026-12-15 19:06:01 | [原视频 2:38](https://www.bilibili.com/video/BV1zjUTzsE5t/?t=158) · [转载来源](https://www.youtube.com/watch?v=8CfisVCFaxM) | 单圈四车，韩语录像结算与标题一致，画面未见飞宠。标题仅称「神秘车辆」，需核对车型、改装、速度档及运行环境。 |
+| 神之国度 奥丁宫殿 · AI · 1:32.48 | [phc981112](https://space.bilibili.com/229889283) | 2026-12-15 19:06:37 | [原视频 1:57](https://www.bilibili.com/video/BV1inUTzQEUS/?t=117) · [转载来源](https://www.youtube.com/watch?v=EDJfmk68jzM) | 两圈，韩语录像结算与标题一致，画面未见飞宠。标题仅称「神秘车辆」，需核对车型、改装、速度档及运行环境。 |
+| 城镇高速公路 · AI · 1:17.79 | [phc981112](https://space.bilibili.com/229889283) | 2026-12-15 19:09:11 | [原视频 1:59](https://www.bilibili.com/video/BV1qnUTzQEKg/?t=119) · [转载来源](https://www.youtube.com/watch?v=LJTjb7tfV0E) | 两圈，韩语录像结算与标题一致，画面未见飞宠。标题仅称「神秘车辆」，需核对车型、改装、速度档及运行环境。 |
 | 城镇高速公路 · AI · 1:30.67 | [whoiszero\_](https://space.bilibili.com/19971959) | 2026-12-13 01:19:25 | [原视频 1:41](https://www.bilibili.com/video/BV1wjyTzDEGo/?t=101) | 疾影迅、标准速度、个人计时两圈。标题与结算一致，零撞击，未见飞宠。需核对改装及运行环境。 |
 | 城镇高速公路 · AI · 1:30.712 | [是安德鲁呀](https://space.bilibili.com/386875653) | 2026-12-13 13:44:31 | [原视频 1:40](https://www.bilibili.com/video/BV1wgCkzUEfR/?t=100) | 光明骑士迅、标准速度、个人计时两圈。简介注明 KartSim 和最佳成绩，画面标注 Infron.AI，冲线处结束，未见飞宠。需核对改装和最终结算。 |
 | 城镇高速公路 · AI · 1:44.54 | [Kart星云](https://space.bilibili.com/355881617) | 2026-12-13 13:54:34 | [原视频 1:52](https://www.bilibili.com/video/BV1cGCkz7Eub/?t=112) | 天浪 SR-SE、L2、两圈，复古实机录制。简介署名 AI 训练作者 SmallHyun。结算与标题一致，未见飞宠，需核对改装。 |
