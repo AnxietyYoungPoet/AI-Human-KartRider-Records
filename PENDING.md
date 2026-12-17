@@ -4,6 +4,14 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 龙行华夏 天门山 · AI 双车实战 | [opwsuuu](https://space.bilibili.com/1655949) | 2026-12-17 12:55:05 | [原视频 11:19](https://www.bilibili.com/video/BV1zemRzsE7C/?t=679) | 简介称白骑士迅、本地双开客户端联机。末场单圈双车冲线，面板显示相差 0.148 秒。需核对各场完赛时间、速度档、无改与无飞宠。 |
+| 城镇运河 · AI · 0:57.94 | [甜蜜藏在嘴里](https://space.bilibili.com/203731545) | 2026-12-17 13:22:36 | [原视频 1:05](https://www.bilibili.com/video/BV1Z9m9zQELc/?t=65) | 无限、组队计时三圈，标题注明纯 LINK，与结算一致。画面未见飞宠，需核对车型、无改及运行环境。 |
+| 森林发夹 · AI 训练对照 | [快活林11](https://space.bilibili.com/321646895) | 2026-12-17 14:31:36 | [原视频 2:11](https://www.bilibili.com/video/BV1L1mozREci/?t=131) | 上屏标注训练 10 小时后 2:11，下屏标注首次 3:25。未见可读结算，需核对完整跑法、精确成绩、圈数、车辆条件、速度及运行环境。 |
+| 森林发夹 · AI · 1:50.68 | [phc981112](https://space.bilibili.com/229889283) | 2026-12-17 15:50:54 | [原视频 2:06](https://www.bilibili.com/video/BV1xsmozgEey/?t=126) | 简介署名 [라넥냥이](https://youtu.be/0pcIyb45VTU)。韩文起跑面板标注「통합」、个人计时，两圈结算与标题一致。画面未见飞宠，需核对车型、无改、速度档对应关系及运行环境。 |
+| 沙漠金字塔 · AI 四车实战 | [风间小得](https://space.bilibili.com/6802787) | 2026-12-17 16:13:16 | [原视频 1:34](https://www.bilibili.com/video/BV1nemozAEab/?t=94) | 简介注明离线模拟。三圈完赛排名为 AI 2 1:22.560、AI 4 1:22.624、AI 1 1:23.472、AI 3 1:25.008。需核对速度档及各车车型、无改与无飞宠。 |
+| 黄金文明 黄金坐标 · AI · 1:27.388 | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-17 20:21:19 | [原视频 1:38](https://www.bilibili.com/video/BV1oAmfzwErM/?t=98) | 投稿带 AI 标签，两圈实跑成绩卡为 1:27.388，标题与结算为 1:27.38。未见飞宠，需确认车型、无改、速度及运行环境。 |
+| 太空蜿蜒跑道 · AI · 1:39.083 | [zhenyuMax](https://space.bilibili.com/452128900) | 2026-12-17 20:26:09 | [原视频 1:50](https://www.bilibili.com/video/BV1cRmZzBEAZ/?t=110) | 疾影迅单圈，标题和简介注明训练成绩 1:39.083，结算为 1:39.08。画面未见飞宠，需核对无改、速度及运行环境。 |
+| 侏罗纪恐龙岛大冒险 · AI · 1:42.288 | [四夕一大\_](https://space.bilibili.com/7881983) | 2026-12-17 22:11:46 | [原视频 1:52](https://www.bilibili.com/video/BV1MrmZz7EzD/?t=112) | 标题注明光明骑士迅及毫秒成绩。标准速度、个人计时两圈，P1 与 [P2 无配乐版](https://www.bilibili.com/video/BV1MrmZz7EzD/?p=2&t=112) 同一跑法，结算均为 1:42.28。未见飞宠，需核对无改及运行环境。 |
 | 沙漠旋转工地 · AI · 1:44.96 | [pinklinus](https://space.bilibili.com/1896014425) | 2026-12-16 15:51:13 | [原视频 1:46](https://www.bilibili.com/video/BV1uzmUzoEas/?t=106) | 标题注明光明骑士迅及成绩，标准速度、个人计时两圈。P1 与 [P2 KartSim 原片](https://www.bilibili.com/video/BV1uzmUzoEas/?p=2&t=106) 为同一跑法，均显示完成，未见飞宠。需核对无改，分 P 名「纯原版视频」未说明车辆配置。 |
 | 城镇高速公路 · AI 理论值 · 1:30.192 | [是安德鲁呀](https://space.bilibili.com/386875653) | 2026-12-16 21:27:39 | [原视频 1:30](https://www.bilibili.com/video/BV1qUmSzzEGt/?t=90) | 简介注明 KartSim、光明骑士迅无改。作者评论称经全局优化搜索估算极限，误差约 10 毫秒。回放未见飞宠，末帧为第 2 圈 1:30.10，需核对实际完赛成绩。 |
 | WKC 沙场拉力 · AI · 1:15.96 | [\_WAKER\_](https://space.bilibili.com/30682427) | 2026-12-16 22:56:43 | [原视频 1:35](https://www.bilibili.com/video/BV1UpmSz4EfR/?t=95) | 标准速度、个人计时单圈，结算与标题一致，撞击 0 次，画面未见飞宠。需核对车型及无改。 |
