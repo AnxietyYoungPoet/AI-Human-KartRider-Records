@@ -1562,5 +1562,28 @@
     "video_at_seconds": 99,
     "other_video": "https://www.bilibili.com/video/BV17HmZzcEya/?p=2",
     "note": "标题注明无改，画面未见飞宠。P2 说明逐批删减按键并重跑两圈核对轨迹，按键由 3226 次减至 1251 次。两版逐帧复现同一跑法，只计一次。"
+  },
+  {
+    "game": "跑跑卡丁车端游规则",
+    "track": "沙漠 古老水渠",
+    "kind": "AI",
+    "time": "1:32.992",
+    "time_ms": 92992,
+    "precision_ms": 1,
+    "kart": "疾影 迅",
+    "setup": "无改、无飞宠",
+    "speed": "标准",
+    "mode": "单车两圈",
+    "runtime": null,
+    "driver": null,
+    "driver_bilibili": null,
+    "uploader": "浅度学习_",
+    "uploader_bilibili": "https://space.bilibili.com/236005198",
+    "published_at": "2026-12-18T11:00:00+08:00",
+    "video": "https://www.bilibili.com/video/BV17BUbzSExh/",
+    "evidence": "标题、简介、两圈画面与结算",
+    "video_at_seconds": 104,
+    "other_video": null,
+    "note": "标题注明疾影无改，简介写作「疾影讯原版无改」，标准速度，AI 离线搜索最优按键序列。画面未见飞宠。结算为 1:32.99，撞击 7 次，加速 27 次，毫秒取自标题。"
   }
 ]
