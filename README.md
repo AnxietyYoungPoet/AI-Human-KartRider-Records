@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 75 条公开完赛成绩，覆盖 33 个赛道或正反向项目。其中 61 条 AI 成绩来自 22 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 84 条公开完赛成绩，覆盖 36 个赛道或正反向项目。其中 70 条 AI 成绩来自 25 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -36,6 +36,8 @@
 | AI | **1:33.104** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 · 本地网页模拟器 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-08 09:07:46 | [原视频](https://www.bilibili.com/video/BV1qwkZzLETS/) · [3:28](https://www.bilibili.com/video/BV1qwkZzLETS/?t=208) · [补充](https://www.bilibili.com/video/BV1n7kSzAESY/?p=1) | 标题与结算。 结算显示 1:33.10，毫秒取自标题。作者限制左右同按和快速换键等操作后离线搜索。同作者同赛道疾影迅对照，沿用已确认的无改条件，画面未见飞宠。 |
 | AI | **1:34.21** | 无改、无飞宠 · 标准 · 单车两圈 · 国服客户端 | — | [5tar1ight](https://space.bilibili.com/2416293) | 2026-12-05 15:24:45 | [原视频](https://www.bilibili.com/video/BV1oekhzBE5H/) · [1:42](https://www.bilibili.com/video/BV1oekhzBE5H/?t=102) | 原视频结算。 标题注明无改，视频画面未见飞宠。简介中的「33 后半」是作者描述的训练进度。 |
 | 人类 | **1:34.38** | 诛仙四剑 迅 · 原版、无飞宠 · 标准 · 计时 | [间](https://space.bilibili.com/203655507) | [RuAngelos](https://space.bilibili.com/203655507) | 2026-03-13 12:54:49 | [原视频](https://www.bilibili.com/video/BV1ETcSzREjd/) · [补充](https://www.bilibili.com/video/BV1e119z3EXS/) | 原标题与对比视频简介。 原投稿标注原版。对比视频注明以无改无飞宠为准。 |
+| AI | **1:35.712** | 练习用卡丁车 V1 · 无改、无飞宠 · 单车两圈 · KartSim | [轩辕仙剑](https://space.bilibili.com/15310031) | [轩辕仙剑](https://space.bilibili.com/15310031) | 2026-12-21 09:35:24 | [原视频](https://www.bilibili.com/video/BV1kzUZzrE6X/) · [1:39](https://www.bilibili.com/video/BV1kzUZzrE6X/?t=99) | 标题、简介分段与冲线画面。 标题注明原厂无改，画面未见飞宠。简介注明在 KartSim 中使用深度强化学习、轨迹搜索与局部优化。两圈 48.592 + 47.120 秒，冲线显示 1:35.71，毫秒取自简介。 |
+| AI | **1:50.992** | 金猪祈福车 PRO · 无改、无飞宠 · 国服复古 L2 · 个人计时两圈 · KartSim | [KaRL丶小氮](https://space.bilibili.com/402099035) | [KaRL丶小氮](https://space.bilibili.com/402099035) | 2026-12-21 17:31:09 | [原视频](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=1) · [1:58](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=1&t=118) · [补充](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=2) | 标题、简介、起跑画面与结算。 简介注明原装无改、KartSim 验真及国服复古 L2（speed 3），起跑界面显示「普通」。画面未见飞宠。两圈 56.712 + 54.280 秒，结算 1:50.99，毫秒取自简介。作者标注 AI、TAS，P2 复用 P1 按键对照棉花糖 SR。 |
 
 ### 矿山曲折滑坡
 
@@ -95,6 +97,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:01.69** | 低音炮 V1 · 无改、无飞宠 · 标准 · 个人计时单圈 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-21 23:19:10 | [原视频](https://www.bilibili.com/video/BV1JqSAzEEFF/) · [1:13](https://www.bilibili.com/video/BV1JqSAzEEFF/?t=73) | 标题、起跑信息与结算。 标题注明低音炮 V1 无改无鸟。单圈结算与标题一致，撞击 0 次，加速 20 次。 |
 | AI | **1:03.536** | 光明骑士 · 无改、无飞宠 · 单车一圈 | — | [skyuzo](https://space.bilibili.com/3747591831424505) | 2026-12-05 14:34:10 | [原视频](https://www.bilibili.com/video/BV1ZtkhzkEXG/) · [补充](https://www.bilibili.com/video/BV1GkkhzPE9V/) | 标题与结算。 无改由仓库维护者确认。视频画面未见飞宠。 |
 | 人类 | **1:05.66** | 诛仙四剑 迅 · 无改、无飞宠 · 计时 | [李宰赫](https://space.bilibili.com/3546582230240150) | [繁荣山丘某病院院长](https://space.bilibili.com/20348990) | 2025-11-14 10:13:38 | [原视频](https://www.bilibili.com/video/BV1xeCKBiEzD/?p=1) · [补充](https://www.bilibili.com/video/BV1GkkhzPE9V/) | 分 P 标题。 无改由仓库维护者确认。视频画面未见飞宠。 |
 
@@ -102,14 +105,23 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:47.856** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-21 22:39:02 | [原视频](https://www.bilibili.com/video/BV1k2SFzyEj3/?p=1) · [1:59](https://www.bilibili.com/video/BV1k2SFzyEj3/?p=1&t=119) | 标题、简介、P1 圈数与结算。 简介写作「疾影讯原版无改」，标准速度，AI 离线搜索最优按键序列。画面未见飞宠。两圈结算 1:47.85，撞击 2 次，毫秒取自标题。P2 为配乐版。 |
+| AI | **1:49.96** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [穆穆穆穆穆kol](https://space.bilibili.com/214688345) | 2026-12-21 02:25:02 | [原视频](https://www.bilibili.com/video/BV14NURzMETK/) · [2:01](https://www.bilibili.com/video/BV14NURzMETK/?t=121) | 标题、简介、起跑画面与结算。 标题注明光明骑士迅无改，画面未见飞宠。简介称用 GPT-6.3 Astra 辅助训练。两圈结算与标题一致，撞击 0 次。 |
 | AI | **1:50.848** | 光明骑士 迅 · 无改、无飞宠 · 标准 · KartSim | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-11-29 23:53:49 | [原视频](https://www.bilibili.com/video/BV1uw1mzjEUU/) · [补充](https://www.bilibili.com/video/BV1fA12zdEFt/) | 标题。 原帖简称「大城堡」，赛道由画面核对。视频画面未见飞宠。 |
 | 人类 | **1:52.17** | 先驱者 迅 · 无改、无飞宠 · 计时 | [KartFinalBoss](https://space.bilibili.com/3546841893308837) | [KartFinalBoss](https://space.bilibili.com/3546841893308837) | 2026-01-18 13:17:30 | [原视频](https://www.bilibili.com/video/BV17hkWBBEo8/) · [补充](https://www.bilibili.com/video/BV1fA12zdEFt/) | 标题与结算。 无改由仓库维护者确认。视频画面未见飞宠。 |
+
+### WKC 狮城狂飙
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:47.93** | 低音炮 V1 · 无改、无飞宠 · 标准 · 个人计时两圈 · 模拟器（名称未注明） | — | [x5427876](https://space.bilibili.com/567282975) | 2026-12-21 11:30:00 | [原视频](https://www.bilibili.com/video/BV1WqUvzyE47/) · [1:58](https://www.bilibili.com/video/BV1WqUvzyE47/?t=118) · [补充](https://www.bilibili.com/video/BV1EsUozAEfU/) | 标题、简介、起跑画面与结算。 简介注明无宠物、无改装、标准速度。两圈结算与标题一致，撞击 0 次，加速 29 次。车尾显示 SIM，另有对照视频在 1:10 标明本稿 BV 号。 |
 
 ### 冰山滑雪场
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:59.95** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 · 实机录制（客户端未注明） | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-12 22:30:28 | [原视频](https://www.bilibili.com/video/BV1VhyNzYEps/) · [2:12](https://www.bilibili.com/video/BV1VhyNzYEps/?t=132) | 标题、简介与结算。 起跑画面写作「冰河滑雪场」，标准速度、个人计时两圈。标题注明疾影迅无改，简介注明实机录制。画面未见飞宠，结算与标题一致，撞击 1 次。 |
+| AI | **1:59.98** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-21 22:46:12 | [原视频](https://www.bilibili.com/video/BV1iZSFzTEzC/) · [2:12](https://www.bilibili.com/video/BV1iZSFzTEzC/?t=132) | 标题、起跑信息与结算。 起跑画面写作「冰河 滑雪场」。标题注明无改无鸟、禁 LINK、禁无缝。两圈结算为 1:59.98，另列的 1:59.95 为历史最佳。 |
 
 ### 冰河破碎雪原
 
@@ -122,6 +134,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:29.98** | 疾影 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 · Mac（客户端未注明） | — | [CK车队官方账号](https://space.bilibili.com/3546757591992554) | 2026-12-15 23:25:06 | [原视频](https://www.bilibili.com/video/BV1KPUuzGEU4/) · [1:39](https://www.bilibili.com/video/BV1KPUuzGEU4/?t=99) | 标题、简介、起跑画面与结算。 标题注明疾影迅无改、个人集气，画面未见飞宠。模型由 ck跺脚脚训练。片尾注明 Mac 系统，未注明客户端。结算与标题一致，撞击 2 次，加速 29 次。 |
+
+### 刀剑 龙之路
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **0:56.976** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时单圈 · KartSim | — | [Pionxzh](https://space.bilibili.com/126022916) | 2026-12-21 23:35:59 | [原视频](https://www.bilibili.com/video/BV1HhSAzpEk8/) · [1:08](https://www.bilibili.com/video/BV1HhSAzpEk8/?t=68) | 标题、简介、起跑画面与结算。 简介注明无改无鸟、使用 KartSim。单圈结算 0:56.97，撞击 0 次，毫秒取自标题。 |
 
 ### 城镇公路（反向）
 
@@ -181,6 +199,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:32.992** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-18 11:00:00 | [原视频](https://www.bilibili.com/video/BV17BUbzSExh/) · [1:44](https://www.bilibili.com/video/BV17BUbzSExh/?t=104) | 标题、简介、两圈画面与结算。 标题注明疾影无改，简介写作「疾影讯原版无改」，标准速度，AI 离线搜索最优按键序列。画面未见飞宠。结算为 1:32.99，撞击 7 次，加速 27 次，毫秒取自标题。 |
+
+### 沙漠 被遗忘的记忆
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **2:25.88** | 光明骑士 迅 · 无改、无飞宠 · 国服标准 · 个人计时单圈 | — | [穆穆穆穆穆kol](https://space.bilibili.com/214688345) | 2026-12-21 17:15:33 | [原视频](https://www.bilibili.com/video/BV1viUfzYEDH/?p=1) · [2:37](https://www.bilibili.com/video/BV1viUfzYEDH/?p=1&t=157) | 标题、简介、起跑画面与结算。 简介注明原车无改、全程 AI 控制，画面未见飞宠。单圈结算与标题一致，撞击 1 次。P2 人类指法版的成绩及撞击、加速次数相同。 |
 
 ### 沙漠旋转工地（反向）
 
