@@ -4,6 +4,14 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 黄金文明 黄金坐标 · AI · 1:41.84 | [TimeDrift](https://space.bilibili.com/141643283) | 2026-12-24 01:44:12 | [原视频 1:53](https://www.bilibili.com/video/BV1hmSHzWEnm/?t=113) | 标题注明复古 L2，起跑显示普通、个人计时两圈。结算与标题一致。需核对车型、无改、无飞宠和运行环境。 |
+| 太空蜿蜒跑道 · 纸箱车 · 1:36.68 | [陶吉吉日勺音乐产房](https://space.bilibili.com/63647654) | 2026-12-24 02:09:27 | [原视频 1:48](https://www.bilibili.com/video/BV1hySHzxEXn/?t=108) | 简介提及 AI，标签含强化学习。标准速度个人计时单圈，结算零碰撞。需确认本次操作来源、无改、无飞宠和运行环境。 |
+| 沙漠旋转工地 · AI 与人类对照 | [快活林11](https://space.bilibili.com/321646895) | 2026-12-24 10:31:47 | [原视频 2:10](https://www.bilibili.com/video/BV111SszpEwT/?t=130) | 上屏 AI 训练一小时后显示「完成」，字幕标注 2 分 05 秒，车尾显示 SIM。需核对精确结算、圈数、车型、无改、无飞宠、速度档和模拟环境。 |
+| 黄金文明 黄金坐标 · AI · 2:21.76 | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-24 11:58:06 | [原视频 2:34](https://www.bilibili.com/video/BV1LWSszqECx/?t=154) | 标题注明白色钢琴和《Magnolia》Extra 谱面。标准速度个人计时两圈，结算零碰撞。需核对无改、无飞宠、谱面与驾驶输入的关系及运行环境。 |
+| 龙行华夏 龙之遗迹 · AI · 1:46.41 | [TimeDrift](https://space.bilibili.com/141643283) | 2026-12-24 13:34:06 | [原视频 1:57](https://www.bilibili.com/video/BV1n3Ssz1Ein/?t=117) | 标题注明 L2，起跑显示普通、个人计时单圈。结算与标题一致。需核对车型、无改、无飞宠和运行环境。 |
+| 城镇高速公路 · AI 线索 · 1:44.472 | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-24 16:32:40 | [原视频 1:57](https://www.bilibili.com/video/BV1z7S4zJETB/?t=117) | 标题注明棉花糖 SRX-9、L2。两圈结算 1:44.47，实跑成绩卡 1:44.472。需确认是否由 AI 驾驶、无改、无飞宠及运行环境。 |
+| 沙漠旋转工地（反向） · AI · 2:01.58 | [_WAKER_](https://space.bilibili.com/30682427) | 2026-12-24 21:40:23 | [原视频 2:08](https://www.bilibili.com/video/BV1SEStzqErA/?t=128) | 反向赛道，标准速度个人计时两圈，结算与标题一致。需核对车型、无改、无飞宠和运行环境。 |
+| 六图 AI 训练对照 | [LeoTan](https://space.bilibili.com/5082433) | 2026-12-24 23:25:27 | [原视频 7:44](https://www.bilibili.com/video/BV1oKStz1Ezj/?t=464) | 同一网络成绩图列出城镇高速公路 1:33.82、森林发夹 2:01.88、大城堡秘密地下室 1:52.68、沙漠旋转工地 1:50.08、太空蜿蜒跑道 1:55.19、工厂第五区 1:20.44。另见 6:33 大城堡专项 1:51.98。片尾注明 KartSim，需核对各项是单次完赛还是统计值、对应结算、圈数、速度、车型、无改与无飞宠。 |
 | 太空惊恐高架 · PPO 线索 · 1:48.97 | [一只小笨比w](https://space.bilibili.com/4951129) | 2026-12-22 10:02:06 | [原视频 1:59](https://www.bilibili.com/video/BV13BSKzLEKm/?t=119) | 标题注明低音炮 V1、禁 Link 与无缝，标签含 PPO。标准速度个人计时两圈，结算与标题一致，画面未见飞宠。需确认 AI 操作来源、无改及运行环境。 |
 | 森林发夹 · AI 八车实战 | [风间小得](https://space.bilibili.com/6802787) | 2026-12-22 10:22:03 | [原视频 2:26](https://www.bilibili.com/video/BV1QiSKz1EmB/?t=146) | 本地离线模拟两圈。完赛排名依次为 AI 4 2:10.336、AI 2 2:10.512、AI 8 2:10.736、AI 5 2:10.896、AI 6 2:11.984、AI 1 2:12.528、AI 7 2:14.848、AI 3 2:16.992。需核对速度档及各车车型、无改、无飞宠。 |
 | 龙行华夏 龙之遗迹 · AI 解说对照 · 1:30.968 | [TakinWich](https://space.bilibili.com/7498375) | 2026-12-22 12:00:00 | [原视频 2:28](https://www.bilibili.com/video/BV1gNUfzREX9/?t=148) | 李中大解说[云霄9653 的 12 月 20 日原跑法](https://www.bilibili.com/video/BV1wZUpzkEuz/?t=103)。两圈实跑成绩卡均为 1:30.968，结算 1:30.96，LINK 86 次。画面未见飞宠，需核对车型、无改、速度档及运行环境。 |
