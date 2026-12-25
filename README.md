@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 94 条公开完赛成绩，覆盖 40 个赛道或正反向项目。其中 80 条 AI 成绩来自 26 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 100 条公开完赛成绩，覆盖 43 个赛道或正反向项目。其中 86 条 AI 成绩来自 26 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -20,6 +20,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:27.88** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [whoiszero\_](https://space.bilibili.com/19971959) | 2026-12-25 18:00:00 | [原视频](https://www.bilibili.com/video/BV1z2STzZEPr/?p=1) · [1:37](https://www.bilibili.com/video/BV1z2STzZEPr/?p=1&t=97) · [补充](https://www.bilibili.com/video/BV1z2STzZEPr/?p=2) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。P1 为纯享版，P2 与上一版影子对比，本次跑法只计一次。 |
 | AI | **1:29.84** | 低音炮 V1 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-19 16:44:20 | [原视频](https://www.bilibili.com/video/BV1hUULzvENN/) · [1:43](https://www.bilibili.com/video/BV1hUULzvENN/?t=103) | 标题、起跑信息、两圈画面与结算。 标题注明低音炮 V1 无改无鸟。起跑显示标准速度、个人计时，结算与标题一致。 |
 | AI | **1:29.96** | 疾影 迅 · 无改、无飞宠 · 单车两圈 | — | [whoiszero\_](https://space.bilibili.com/19971959) | 2026-12-17 23:50:00 | [原视频](https://www.bilibili.com/video/BV17HmZzcEya/) · [1:39](https://www.bilibili.com/video/BV17HmZzcEya/?t=99) · [补充](https://www.bilibili.com/video/BV17HmZzcEya/?p=2) | 标题、P1 结算与 P2 两版同步对比。 标题注明无改，画面未见飞宠。P2 说明逐批删减按键并重跑两圈核对轨迹，按键由 3226 次减至 1251 次。两版逐帧复现同一跑法，只计一次。 |
 | AI | **1:30.984** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 单车两圈 · KartSim（Kartweb） | — | [酷奇今天吃什么](https://space.bilibili.com/384003045) | 2026-12-11 17:17:48 | [原视频](https://www.bilibili.com/video/BV1YoCszpEBn/) · [1:39](https://www.bilibili.com/video/BV1YoCszpEBn/?t=99) | 原标题、冲线与原厂配置画面。 冲线前计时显示 1:30.97，随后切到原厂配置。精确成绩取自标题。配置画面注明光明骑士迅原厂、禁止改装、标准速度、个人赛两圈，画面未见飞宠。简介署名程霜528训练、投稿者修改路线。程霜528在评论中确认以 TAS、强化学习和 PPO 生成指法，上传至 Kartweb AI 榜，时间步长 8 ms。 |
@@ -65,6 +66,7 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:38.89** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-25 21:29:57 | [原视频](https://www.bilibili.com/video/BV1btSuzUEou/) · [1:56](https://www.bilibili.com/video/BV1btSuzUEou/?t=116) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。简介称为 AI 拟人跑法。 |
 | AI | **1:47.53** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-12-08 20:14:16 | [原视频](https://www.bilibili.com/video/BV19gCFzmEUW/) · [1:58](https://www.bilibili.com/video/BV19gCFzmEUW/?t=118) · [补充](https://www.bilibili.com/video/BV1peCFzwE4o/) | 标题、简介与结算。 结算显示 1:47.53，撞击 0 次。作者注明继续使用上期同一辆疾影迅，沿用上期的无改条件，画面未见飞宠。补充视频为 Aoxynh 的 1:47.92 对照。 |
 | 人类 | **1:47.92** | 黑色棉花糖 V1 · 原版、无飞宠 · S2 · 个人 | [卡尔](https://space.bilibili.com/8849682) | [皮卡皮卡尔](https://space.bilibili.com/8849682) | 2021-10-02 18:05:14 | [原视频](https://www.bilibili.com/video/BV15v411G7he/) | 标题。 视频画面未见飞宠。 |
 | AI | **1:47.92** | 无改、无飞宠 · 单车两圈 | — | [TGG总冠军低调](https://space.bilibili.com/93723755) | 2026-11-29 16:45:41 | [原视频](https://www.bilibili.com/video/BV1jh1LzTEqg/) · [2:03](https://www.bilibili.com/video/BV1jh1LzTEqg/?t=123) · [补充](https://www.bilibili.com/video/BV1s41yzaEx8/) | 原视频结算。 标题写作 1:47.93，按原视频结算取 1:47.92。无改由仓库维护者确认。视频画面未见飞宠。 |
@@ -239,8 +241,21 @@
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:43.85** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-25 14:49:38 | [原视频](https://www.bilibili.com/video/BV1gPSMzjEMD/) · [2:01](https://www.bilibili.com/video/BV1gPSMzjEMD/?t=121) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。简介另列云霄的 1:47.52 作对照。 |
 | AI | **1:48.960** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-15 07:00:00 | [原视频](https://www.bilibili.com/video/BV1obUFzAEwP/) · [2:00](https://www.bilibili.com/video/BV1obUFzAEwP/?t=120) · [补充](https://www.bilibili.com/video/BV11AUTzPE8X/) | 标题、简介与结算。 简介写作「疾影讯原版无改」，注明标准速度，AI 离线搜索最优按键序列。画面未见飞宠。结算为 1:48.96，撞击 4 次，加速 36 次，毫秒取自标题。所说的李宰赫对照上屏署名浅度学习_。 |
 | AI | **1:54.928** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 · KartSim | — | [Pionxzh](https://space.bilibili.com/126022916) | 2026-12-15 01:13:25 | [原视频](https://www.bilibili.com/video/BV1cjUFzGEm7/) · [2:06](https://www.bilibili.com/video/BV1cjUFzGEm7/?t=126) | 标题、简介、起跑画面与结算。 简介注明无改无鸟，使用 KartSim。结算为 1:54.92，撞击 0 次，毫秒取自标题。 |
+
+### 海盗峭壁瞭望塔
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:29.68** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-25 23:27:56 | [原视频](https://www.bilibili.com/video/BV1eFSGzvEQ2/) · [1:47](https://www.bilibili.com/video/BV1eFSGzvEQ2/?t=107) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。简介称为 AI 拟人跑法。 |
+
+### 海盗破裂海浪
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:25.79** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-25 09:37:04 | [原视频](https://www.bilibili.com/video/BV1f5SezeEGq/) · [1:43](https://www.bilibili.com/video/BV1f5SezeEGq/?t=103) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。分 P 标题写作 1:25.808，采用投稿主标题与结算一致的 1:25.79。 |
 
 ### 海盗绝壁海湾（反向）
 
@@ -283,6 +298,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:57.968** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-16 20:22:27 | [原视频](https://www.bilibili.com/video/BV1s5mDzQEA3/) · [2:11](https://www.bilibili.com/video/BV1s5mDzQEA3/?t=131) | 标题、简介、起跑画面与结算。 简介写作「疾影讯原版无改」，注明标准速度。AI 离线搜索最优按键操作序列，画面未见飞宠。结算为 1:57.96，撞击 3 次，毫秒取自标题。 |
+
+### 矿山支配者
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **2:59.60** | 低音炮 V1 · 无改、无飞宠 · 单车一圈 | — | [轩辕仙剑](https://space.bilibili.com/15310031) | 2026-12-25 22:22:27 | [原视频](https://www.bilibili.com/video/BV1BMSuzaEji/) · [3:13](https://www.bilibili.com/video/BV1BMSuzaEji/?t=193) | 标题与结算。 标题注明低音炮 V1 无改无鸟。结算的比赛时间为 2:59.60，最佳单圈栏为 2:59.55，采用与标题一致的比赛时间。 |
 
 ### 童话世界 彩虹之门
 

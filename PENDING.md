@@ -4,6 +4,14 @@
 
 | 项目 | UP 主 | B 站发布时间（UTC+08:00） | 视频 | 需要核对 |
 | --- | --- | --- | --- | --- |
+| 太空蜿蜒跑道 · AI · 1:35.66 | [phc981112](https://space.bilibili.com/229889283) | 2026-12-25 00:47:36 | [原视频 1:43](https://www.bilibili.com/video/BV1iQS8zXEeD/?t=103) | 简介链接至 [YouTube 原片](https://www.youtube.com/watch?v=gAYNAvGjJGI)。韩语画面显示 통합、个人计时、四车单圈，结算与标题一致。需核对车型、无改、无飞宠、速度档对应关系及运行环境。 |
+| 太空蜿蜒跑道 · AI · 1:33.39 | [陶吉吉日勺音乐产房](https://space.bilibili.com/63647654) | 2026-12-25 03:30:39 | [原视频 1:46](https://www.bilibili.com/video/BV1GvSbz1Eyt/?t=106) | 标题注明纸箱车，起跑显示标准速度、个人计时单圈。结算零碰撞，画面未见飞宠。需确认无改及运行环境。 |
+| 龙行华夏 龙之遗迹 · AI 实战 · 1:41.07 | [风间小得](https://space.bilibili.com/6802787) | 2026-12-25 08:13:11 | [原视频 2:01](https://www.bilibili.com/video/BV1aAShzLEN3/?t=121) | 本地离线八车两圈，AI 3 夺冠。简介的 1:34.96 为限制 Link 的计时成绩，需另核单车完赛录像。实战需核对车型、无改、无飞宠、速度档及具体环境。 |
+| 矿山曲折滑坡 · AI 离线搜索 · 1:05.824 | [资管驯机师](https://space.bilibili.com/397462866) | 2026-12-25 10:38:43 | [原视频 0:33](https://www.bilibili.com/video/BV1J8SYzvEaX/?t=33) | 简介注明 KartSim、黄金风翼 V1、国服标准速度、单圈，按键重放四次。GPT-6.3 逐帧搜索，3:47 显示此前的 1:05.968，最终成绩见 0:33 和 4:05。另报 Gemini 1:11.200、Kimi 1:26.432。画面按轨迹重绘，无改说明仅明确指向[李宰赫对照录像](https://www.bilibili.com/video/BV1PBNJzoEZm/)。需核对各 AI 的无改、无飞宠及原始完赛记录。 |
+| 黄金文明 黄金坐标 · AI 训练 | [南瓜瓜ua](https://space.bilibili.com/46746259) | 2026-12-25 12:25:38 | [原视频 2:36](https://www.bilibili.com/video/BV1JUSazeECy/?t=156) | 0:13 显示标准速度、个人计时两圈，画面标注 AI 按键。片尾出现「完成」，未见最终成绩表。需确认完整成绩、车型、无改、无飞宠及运行环境。 |
+| 城镇高速公路 · AI 实战 · 1:35.952 | [EnixB](https://space.bilibili.com/752160) | 2026-12-25 15:17:43 | [原视频 2:03](https://www.bilibili.com/video/BV1QcSMzEEzd/?t=123) | ReKart Arena 八车两圈，光明骑士 迅，同一模型对抗，含碰撞和尾流。冠军 apenix（P5）成绩与简介一致。需确认无改、无飞宠、速度档及物理规则与端游的对应关系。 |
+| 冰山滑雪场 · AI 线索 · 1:58.968 | [云霄9653](https://space.bilibili.com/217098121) | 2026-12-25 16:22:43 | [原视频 2:11](https://www.bilibili.com/video/BV1HiSTzvECM/?t=131) | 单车两圈，实跑成绩卡为 1:58.968，标题与结算为 1:58.96。画面未见飞宠，需核对 AI 操作来源、车型、无改、速度档及运行环境。 |
+| 城镇高速公路 · AI + TAS · 1:24.992 | [CaptainYolo](https://space.bilibili.com/10574035) | 2026-12-25 17:09:20 | [原视频 1:32](https://www.bilibili.com/video/BV1Y5STzSEyu/?t=92) | 标准速度个人计时两圈，成绩卡与标题一致。作者称参考 24 份 AI 指法，用 GPT-6.3 优化 TAS。标题注明等离子 FXT-R 无改，画面未见飞宠，但简介明确为非官方车，需核对车辆参数是否符合端游规则及运行环境。 |
 | 黄金文明 黄金坐标 · AI · 1:41.84 | [TimeDrift](https://space.bilibili.com/141643283) | 2026-12-24 01:44:12 | [原视频 1:53](https://www.bilibili.com/video/BV1hmSHzWEnm/?t=113) | 标题注明复古 L2，起跑显示普通、个人计时两圈。结算与标题一致。需核对车型、无改、无飞宠和运行环境。 |
 | 太空蜿蜒跑道 · 纸箱车 · 1:36.68 | [陶吉吉日勺音乐产房](https://space.bilibili.com/63647654) | 2026-12-24 02:09:27 | [原视频 1:48](https://www.bilibili.com/video/BV1hySHzxEXn/?t=108) | 简介提及 AI，标签含强化学习。标准速度个人计时单圈，结算零碰撞。需确认本次操作来源、无改、无飞宠和运行环境。 |
 | 沙漠旋转工地 · AI 与人类对照 | [快活林11](https://space.bilibili.com/321646895) | 2026-12-24 10:31:47 | [原视频 2:10](https://www.bilibili.com/video/BV111SszpEwT/?t=130) | 上屏 AI 训练一小时后显示「完成」，字幕标注 2 分 05 秒，车尾显示 SIM。需核对精确结算、圈数、车型、无改、无飞宠、速度档和模拟环境。 |
