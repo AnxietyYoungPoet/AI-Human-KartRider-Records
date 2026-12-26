@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 100 条公开完赛成绩，覆盖 43 个赛道或正反向项目。其中 86 条 AI 成绩来自 26 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 102 条公开完赛成绩，覆盖 44 个赛道或正反向项目。其中 88 条 AI 成绩来自 27 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -39,6 +39,7 @@
 | AI | **1:33.18** | 阿特密斯 V1 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-22 22:08:43 | [原视频](https://www.bilibili.com/video/BV1x8Uyz3E94/) · [1:45](https://www.bilibili.com/video/BV1x8Uyz3E94/?t=105) | 标题、起跑画面与结算。 标题注明拟人跑法、阿特密斯 V1 无改无鸟。标准速度个人计时两圈，本次结算 1:33.18，「最佳单圈」栏另列 1:29.84。 |
 | AI | **1:34.21** | 无改、无飞宠 · 标准 · 单车两圈 · 国服客户端 | — | [5tar1ight](https://space.bilibili.com/2416293) | 2026-12-05 15:24:45 | [原视频](https://www.bilibili.com/video/BV1oekhzBE5H/) · [1:42](https://www.bilibili.com/video/BV1oekhzBE5H/?t=102) | 原视频结算。 标题注明无改，视频画面未见飞宠。简介中的「33 后半」是作者描述的训练进度。 |
 | 人类 | **1:34.38** | 诛仙四剑 迅 · 原版、无飞宠 · 标准 · 计时 | [间](https://space.bilibili.com/203655507) | [RuAngelos](https://space.bilibili.com/203655507) | 2026-03-13 12:54:49 | [原视频](https://www.bilibili.com/video/BV1ETcSzREjd/) · [补充](https://www.bilibili.com/video/BV1e119z3EXS/) | 原标题与对比视频简介。 原投稿标注原版。对比视频注明以无改无飞宠为准。 |
+| AI | **1:35.632** | 练习用卡丁车 V1 · 原版、无飞宠 · 国服标准速度 7 · 个人赛两圈 · KartSim 网页版 | — | [黄埔驾校讲解师](https://space.bilibili.com/1185820042) | 2026-12-26 22:34:57 | [原视频](https://www.bilibili.com/video/BV1daSJzdEK6/) · [1:42](https://www.bilibili.com/video/BV1daSJzdEK6/?t=102) | 标题、简介分段与片尾成绩卡。 简介注明原厂练习用卡丁车 V1，画面未见飞宠。AI 以 8 毫秒为步长离线搜索按键，在 KartSim 本地完整回放。两圈 48.464 + 47.168 秒，作者另用 JS 和 C++ 逐步复核。 |
 | AI | **1:35.712** | 练习用卡丁车 V1 · 无改、无飞宠 · 单车两圈 · KartSim | [轩辕仙剑](https://space.bilibili.com/15310031) | [轩辕仙剑](https://space.bilibili.com/15310031) | 2026-12-21 09:35:24 | [原视频](https://www.bilibili.com/video/BV1kzUZzrE6X/) · [1:39](https://www.bilibili.com/video/BV1kzUZzrE6X/?t=99) | 标题、简介分段与冲线画面。 标题注明原厂无改，画面未见飞宠。简介注明在 KartSim 中使用深度强化学习、轨迹搜索与局部优化。两圈 48.592 + 47.120 秒，冲线显示 1:35.71，毫秒取自简介。 |
 | AI | **1:50.992** | 金猪祈福车 PRO · 无改、无飞宠 · 国服复古 L2 · 个人计时两圈 · KartSim | [KaRL丶小氮](https://space.bilibili.com/402099035) | [KaRL丶小氮](https://space.bilibili.com/402099035) | 2026-12-21 17:31:09 | [原视频](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=1) · [1:58](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=1&t=118) · [补充](https://www.bilibili.com/video/BV1SNUfz9ExC/?p=2) | 标题、简介、起跑画面与结算。 简介注明原装无改、KartSim 验真及国服复古 L2（speed 3），起跑界面显示「普通」。画面未见飞宠。两圈 56.712 + 54.280 秒，结算 1:50.99，毫秒取自简介。作者标注 AI、TAS，P2 复用 P1 按键对照棉花糖 SR。 |
 
@@ -236,6 +237,12 @@
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 人类 | **2:05.81** | 无改、无飞宠 · 计时 | [李宰赫](https://space.bilibili.com/3546582230240150) | [LiZaiHe李宰赫](https://space.bilibili.com/3546582230240150) | 2025-09-12 17:43:03 | [原视频](https://www.bilibili.com/video/BV1UPHkzKErY/) | 标题。 原视频未单独标注无改，按李宰赫成绩的收录口径处理。视频画面未见飞宠。 |
+
+### 海盗 大海盗船长
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **2:51.28** | 低音炮 V1 · 无改、无飞宠 · 单车单圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-26 08:33:39 | [原视频](https://www.bilibili.com/video/BV1cVSLzWEkC/?p=2) · [3:25](https://www.bilibili.com/video/BV1cVSLzWEkC/?p=2&t=205) · [补充](https://www.bilibili.com/video/BV1tsSEzkE4P/) | 标题与 P2 片尾成绩卡。 标题注明低音炮 V1 无改，画面未见飞宠。AI 按目标时间控速，单圈完赛，撞击 7 次、加速 41 次。两分 P 为同一跑法。 |
 
 ### 海盗宝藏迷宫
 
