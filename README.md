@@ -2,7 +2,7 @@
 
 跑跑卡丁车 AI 与人类无改、无飞宠成绩索引。
 
-从哔哩哔哩收录的 121 条公开完赛成绩，覆盖 46 个赛道或正反向项目。其中 107 条 AI 成绩来自 31 位 UP 主，另有 14 条人类成绩。
+从哔哩哔哩收录的 123 条公开完赛成绩，覆盖 47 个赛道或正反向项目。其中 109 条 AI 成绩来自 31 位 UP 主，另有 14 条人类成绩。
 
 [CSV 数据](data/records.csv) · [JSON 数据](data/records.json) · [纳入与核对口径](CONTRIBUTING.md) · [待核对线索](PENDING.md)
 
@@ -204,6 +204,12 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **2:39.72** | 低音炮 V1 · 无改、无飞宠 · 单车一圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-24 22:07:15 | [原视频](https://www.bilibili.com/video/BV135Stz3EUm/) · [2:51](https://www.bilibili.com/video/BV135Stz3EUm/?t=171) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。标题为 2:39.73，采用结算 2:39.72。 |
 
+### 工厂陷阱车间
+
+| 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AI | **1:34.672** | 疾影 · 无改、无飞宠 · 单车三圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-31 11:00:00 | [原视频](https://www.bilibili.com/video/BV1kp2czuEB4/?p=1) · [1:45](https://www.bilibili.com/video/BV1kp2czuEB4/?p=1&t=105) | 标题与 P1 结算。 标题注明疾影无改，三圈画面未见飞宠。结算为 1:34.67，毫秒取自标题。P2 为配乐版。 |
+
 ### 月光之城 秘密通道
 
 | 类型 | 成绩 | 车辆与条件 | 车手 | UP 主 | 发布时间 | 视频 | 成绩依据 |
@@ -264,6 +270,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AI | **1:43.85** | 低音炮 V1 · 无改、无飞宠 · 单车两圈 | — | [腹黑的轩轩](https://space.bilibili.com/2503223) | 2026-12-25 14:49:38 | [原视频](https://www.bilibili.com/video/BV1gPSMzjEMD/) · [2:01](https://www.bilibili.com/video/BV1gPSMzjEMD/?t=121) | 标题与结算。 标题注明低音炮 V1 无改，画面未见飞宠。简介另列云霄的 1:47.52 作对照。 |
 | AI | **1:48.960** | 疾影 迅 · 无改、无飞宠 · 标准 · 单车两圈 | — | [浅度学习\_](https://space.bilibili.com/236005198) | 2026-12-15 07:00:00 | [原视频](https://www.bilibili.com/video/BV1obUFzAEwP/) · [2:00](https://www.bilibili.com/video/BV1obUFzAEwP/?t=120) · [补充](https://www.bilibili.com/video/BV11AUTzPE8X/) | 标题、简介与结算。 简介写作「疾影讯原版无改」，注明标准速度，AI 离线搜索最优按键序列。画面未见飞宠。结算为 1:48.96，撞击 4 次，加速 36 次，毫秒取自标题。所说的李宰赫对照上屏署名浅度学习_。 |
+| AI | **1:54.75** | 等离子 V1 · 无改、无飞宠 · 标准 · 个人计时两圈 | — | [Black·Lotus.](https://space.bilibili.com/521467) | 2026-12-31 08:00:00 | [原视频](https://www.bilibili.com/video/BV1bu22z1E4U/) · [2:05](https://www.bilibili.com/video/BV1bu22z1E4U/?t=125) | 简介、起跑面板与结算。 简介注明实机、无改无鸟。起跑面板显示拟人模式、0 Link，结算比赛时间与简介一致。 |
 | AI | **1:54.928** | 光明骑士 迅 · 无改、无飞宠 · 标准 · 个人计时两圈 · KartSim | — | [Pionxzh](https://space.bilibili.com/126022916) | 2026-12-15 01:13:25 | [原视频](https://www.bilibili.com/video/BV1cjUFzGEm7/) · [2:06](https://www.bilibili.com/video/BV1cjUFzGEm7/?t=126) | 标题、简介、起跑画面与结算。 简介注明无改无鸟，使用 KartSim。结算为 1:54.92，撞击 0 次，毫秒取自标题。 |
 
 ### 海盗峭壁瞭望塔
